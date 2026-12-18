@@ -1,0 +1,1306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Custom software development, business automation, backend systems and application development by Aloe Digital Solution.">
+
+    <meta name="theme-color" content="#030c08">
+
+    <title>Software Development | Aloe Digital Solution</title>
+
+    <link rel="stylesheet" href="../css/services.css">
+
+    <script src="../js/services.js" defer></script>
+
+</head>
+
+<body class="software-page">
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="service-navbar">
+
+        <a href="../index.html" class="service-brand">
+
+            <img src="../assets/images/aloe-logo.jpg"
+                 alt="Aloe Digital Solution">
+
+            <div>
+                <strong>ALOE</strong>
+                <span>DIGITAL SOLUTION</span>
+            </div>
+
+        </a>
+
+        <nav class="service-nav-links">
+
+            <a href="#overview">Overview</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#completed-projects">Projects</a>
+            <a href="#process">Process</a>
+
+        </nav>
+
+        <a href="../index.html#services"
+           class="back-button">
+
+            ← Back to Services
+
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- =====================================
+             3D SOFTWARE ARCHITECTURE HERO
+        ====================================== -->
+
+        <section class="service-hero sw-hero"
+                 id="overview">
+
+            <canvas id="serviceCanvas"
+                    aria-hidden="true"></canvas>
+
+            <div class="service-hero-content">
+
+                <div class="service-label">
+
+                    ✧ DIMENSION 02 / SOFTWARE DEVELOPMENT
+
+                </div>
+
+                <h1>
+
+                    Engineering
+
+                    <br>
+
+                    Intelligent
+
+                    <br>
+
+                    <span>Software.</span>
+
+                </h1>
+
+                <p>
+
+                    Transform complex business challenges
+                    into powerful, scalable and intelligent
+                    software solutions engineered for
+                    the digital future.
+
+                </p>
+
+                <div class="service-hero-buttons">
+
+                    <a href="#pricing" class="primary-btn">
+
+                        Explore Pricing ↗
+
+                    </a>
+
+                    <a href="#completed-projects"
+                       class="secondary-btn">
+
+                        Explore Projects
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- INTERACTIVE ARCHITECTURE -->
+
+            <div class="sw-architecture"
+                 id="swArchitecture">
+
+                <div class="sw-hud">
+
+                    <span>ALOE SYSTEM / 02</span>
+
+                    <span>● ARCHITECTURE ONLINE</span>
+
+                </div>
+
+                <div class="sw-architecture-floor"></div>
+
+                <div class="sw-stack-scene">
+
+                    <div class="sw-stack" id="swStack">
+
+                        <!-- DATABASE -->
+
+                        <button type="button"
+                                class="sw-layer sw-database"
+                                data-layer="3"
+                                aria-pressed="false">
+
+                            <span class="sw-layer-icon">▤</span>
+
+                            <strong>DATABASE</strong>
+
+                            <small>DATA STORAGE</small>
+
+                            <span class="sw-layer-number">04</span>
+
+                        </button>
+
+                        <!-- BACKEND -->
+
+                        <button type="button"
+                                class="sw-layer sw-backend"
+                                data-layer="2"
+                                aria-pressed="false">
+
+                            <span class="sw-layer-icon">⌘</span>
+
+                            <strong>BACKEND</strong>
+
+                            <small>BUSINESS LOGIC</small>
+
+                            <span class="sw-layer-number">03</span>
+
+                        </button>
+
+                        <!-- API -->
+
+                        <button type="button"
+                                class="sw-layer sw-api"
+                                data-layer="1"
+                                aria-pressed="false">
+
+                            <span class="sw-layer-icon">⇄</span>
+
+                            <strong>API LAYER</strong>
+
+                            <small>COMMUNICATION</small>
+
+                            <span class="sw-layer-number">02</span>
+
+                        </button>
+
+                        <!-- FRONTEND -->
+
+                        <button type="button"
+                                class="sw-layer sw-frontend sw-active"
+                                data-layer="0"
+                                aria-pressed="true">
+
+                            <span class="sw-layer-icon">&lt;/&gt;</span>
+
+                            <strong>FRONTEND</strong>
+
+                            <small>USER INTERFACE</small>
+
+                            <span class="sw-layer-number">01</span>
+
+                        </button>
+
+                        <!-- DATA CONNECTIONS -->
+
+                        <div class="sw-data-column sw-column-one"></div>
+
+                        <div class="sw-data-column sw-column-two"></div>
+
+                        <div class="sw-data-column sw-column-three"></div>
+
+                        <div class="sw-data-column sw-column-four"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- ARCHITECTURE CONTROLS -->
+
+                <div class="sw-layer-controls">
+
+                    <button type="button"
+                            data-select-layer="0"
+                            aria-pressed="true"
+                            class="sw-active">
+
+                        Frontend
+
+                    </button>
+
+                    <button type="button"
+                            data-select-layer="1"
+                            aria-pressed="false">
+
+                        API
+
+                    </button>
+
+                    <button type="button"
+                            data-select-layer="2"
+                            aria-pressed="false">
+
+                        Backend
+
+                    </button>
+
+                    <button type="button"
+                            data-select-layer="3"
+                            aria-pressed="false">
+
+                        Database
+
+                    </button>
+
+                </div>
+
+                <!-- LAYER INFORMATION -->
+
+                <div class="sw-layer-info"
+                     aria-live="polite">
+
+                    <div class="sw-small-label"
+                         id="swLayerNumber">
+
+                        ARCHITECTURE / 01
+
+                    </div>
+
+                    <h3 id="swLayerTitle">
+
+                        Frontend Development
+
+                    </h3>
+
+                    <p id="swLayerDescription">
+
+                        Responsive interfaces and intuitive
+                        user experiences.
+
+                    </p>
+
+                    <div id="swLayerTechnologies"
+                         class="sw-tags"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMPANY STATISTICS -->
+
+        <section class="statistics">
+
+            <div class="stat-card">
+                <h2 id="swCompletedCount">—</h2>
+                <p>Completed Software Projects</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="swClientCount">—</h2>
+                <p>Happy Clients</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="swActiveCount">—</h2>
+                <p>Active Projects</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="swExperienceCount">—</h2>
+                <p>Years of Experience</p>
+            </div>
+
+        </section>
+
+
+        <!-- SOFTWARE CAPABILITIES -->
+
+        <section class="service-section"
+                 id="features">
+
+            <div class="section-label">
+
+                01 / SOFTWARE CAPABILITIES
+
+            </div>
+
+            <h2>
+
+                Built for <span>Intelligence.</span>
+
+            </h2>
+
+            <p class="section-description">
+
+                Custom software solutions designed around
+                your business operations and requirements.
+
+            </p>
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">&lt;/&gt;</div>
+
+                    <h3>Custom Software Development</h3>
+
+                    <p>
+
+                        Tailored applications designed
+                        for your unique business needs.
+
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">▣</div>
+
+                    <h3>Desktop Applications</h3>
+
+                    <p>
+
+                        Functional desktop software
+                        for everyday business operations.
+
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">⚙</div>
+
+                    <h3>Business Automation</h3>
+
+                    <p>
+
+                        Automate repetitive tasks and
+                        simplify operational workflows.
+
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">▤</div>
+
+                    <h3>Database Management</h3>
+
+                    <p>
+
+                        Structured data storage,
+                        management and reporting systems.
+
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">⌘</div>
+
+                    <h3>Backend Development</h3>
+
+                    <p>
+
+                        Application logic, authentication
+                        and server-side functionality.
+
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">⇄</div>
+
+                    <h3>API Integration</h3>
+
+                    <p>
+
+                        Connect software applications
+                        and supported third-party services.
+
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">◈</div>
+
+                    <h3>Management Systems</h3>
+
+                    <p>
+
+                        Inventory, billing, administration
+                        and business management solutions.
+
+                    </p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">☁</div>
+
+                    <h3>Cloud Applications</h3>
+
+                    <p>
+
+                        Online software solutions with
+                        suitable cloud deployment options.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOFTWARE PRICING -->
+
+        <section class="service-section pricing-section"
+                 id="pricing">
+
+            <div class="section-label">
+
+                02 / SOFTWARE PACKAGES
+
+            </div>
+
+            <h2>
+
+                Choose Your <span>Solution.</span>
+
+            </h2>
+
+            <p class="section-description">
+
+                Proposed starting prices for different
+                software development requirements.
+
+            </p>
+
+            <div class="pricing-grid">
+
+                <!-- STARTER -->
+
+                <article class="pricing-card">
+
+                    <div class="package-tag">
+
+                        SOFTWARE UNIT / 01
+
+                    </div>
+
+                    <div class="pricing-icon">◇</div>
+
+                    <h3>Starter</h3>
+
+                    <p>For small businesses and basic applications.</p>
+
+                    <div class="package-price">
+
+                        <span>Starting from</span>
+
+                        <h2>₹9,999</h2>
+
+                    </div>
+
+                    <ul class="package-features">
+
+                        <li>Basic custom software</li>
+                        <li>Single functional module</li>
+                        <li>Basic user interface</li>
+                        <li>Database setup</li>
+                        <li>Basic reporting</li>
+                        <li>Software installation assistance</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="package-button">
+
+                        Enquire Now ↗
+
+                    </a>
+
+                </article>
+
+
+                <!-- PROFESSIONAL -->
+
+                <article class="pricing-card featured">
+
+                    <div class="popular-tag">
+
+                        PROFESSIONAL PACKAGE
+
+                    </div>
+
+                    <div class="package-tag">
+
+                        SOFTWARE UNIT / 02
+
+                    </div>
+
+                    <div class="pricing-icon">⬡</div>
+
+                    <h3>Professional</h3>
+
+                    <p>For growing businesses and advanced applications.</p>
+
+                    <div class="package-price">
+
+                        <span>Starting from</span>
+
+                        <h2>₹24,999</h2>
+
+                    </div>
+
+                    <ul class="package-features">
+
+                        <li>Custom software development</li>
+                        <li>Multiple functional modules</li>
+                        <li>Custom UI/UX design</li>
+                        <li>Admin dashboard</li>
+                        <li>User authentication</li>
+                        <li>API integration</li>
+                        <li>Database integration</li>
+                        <li>Domain registration assistance</li>
+                        <li>Deployment assistance</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="package-button">
+
+                        Enquire Now ↗
+
+                    </a>
+
+                </article>
+
+
+                <!-- ENTERPRISE -->
+
+                <article class="pricing-card">
+
+                    <div class="package-tag">
+
+                        SOFTWARE UNIT / 03
+
+                    </div>
+
+                    <div class="pricing-icon">✧</div>
+
+                    <h3>Enterprise</h3>
+
+                    <p>For complex business software requirements.</p>
+
+                    <div class="package-price">
+
+                        <span>Based on requirements</span>
+
+                        <h2>Custom</h2>
+
+                    </div>
+
+                    <ul class="package-features">
+
+                        <li>Custom software architecture</li>
+                        <li>Advanced UI/UX design</li>
+                        <li>Multiple user roles</li>
+                        <li>Business workflow automation</li>
+                        <li>Advanced database integration</li>
+                        <li>Custom API development</li>
+                        <li>Cloud deployment assistance</li>
+                        <li>Domain registration assistance</li>
+                        <li>Performance optimization</li>
+                        <li>Agreed technical support</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="package-button">
+
+                        Request a Quote ↗
+
+                    </a>
+
+                </article>
+
+            </div>
+
+            <p class="pricing-note">
+
+                Final pricing depends on project scope.
+                Domain, hosting, licensing and third-party
+                service charges may be additional.
+
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             3D SOFTWARE CUBES SHOWROOM
+        ====================================== -->
+
+        <section class="sw-showroom"
+                 id="completed-projects">
+
+            <div class="fg-heading">
+
+                <div class="fg-label">
+
+                    ✧ ALOE SOFTWARE SHOWROOM
+
+                </div>
+
+                <h2>
+
+                    Completed <span>Projects.</span>
+
+                </h2>
+
+                <p>
+
+                    Explore software applications
+                    inside our interactive 3D showroom.
+
+                </p>
+
+                <p>
+
+                    Sample concepts are displayed until
+                    actual completed projects are added.
+
+                </p>
+
+            </div>
+
+            <div class="sw-cube-universe"
+                 id="swCubeUniverse">
+
+                <canvas id="swCubeCanvas"
+                        aria-hidden="true"></canvas>
+
+                <div class="sw-showroom-floor"></div>
+
+                <div class="sw-showroom-glow"></div>
+
+                <div class="sw-showroom-indicator">
+
+                    <span class="fg-live-dot"></span>
+
+                    SOFTWARE EXHIBITION / ONLINE
+
+                </div>
+
+                <div class="sw-cube-counter"
+                     id="swCubeCounter">
+
+                    01 / 04
+
+                </div>
+
+                <!-- CUBES GENERATED BY JAVASCRIPT -->
+
+                <div class="sw-cube-stage"
+                     id="swCubeStage"></div>
+
+                <div class="sw-cube-controls">
+
+                    <button type="button"
+                            id="swCubePrev"
+                            aria-label="Previous project">
+
+                        ←
+
+                    </button>
+
+                    <button type="button"
+                            id="swCubePlay"
+                            aria-label="Pause rotation">
+
+                        ❚❚
+
+                    </button>
+
+                    <button type="button"
+                            id="swCubeNext"
+                            aria-label="Next project">
+
+                        →
+
+                    </button>
+
+                </div>
+
+                <div class="sw-showroom-instruction">
+
+                    SELECT A SOFTWARE CUBE TO EXPLORE
+
+                </div>
+
+            </div>
+
+
+            <!-- SELECTED PROJECT DETAILS -->
+
+            <div class="fg-details">
+
+                <div class="fg-project-description">
+
+                    <div class="fg-label"
+                         id="swProjectNumber">
+
+                        PROJECT / 001
+
+                    </div>
+
+                    <h3 id="swProjectName">
+
+                        Software Project Showcase
+
+                    </h3>
+
+                    <p id="swProjectDescription"
+                       aria-live="polite">
+
+                        Select a software cube.
+
+                    </p>
+
+                    <div class="fg-technologies"
+                         id="swProjectTechnologies"></div>
+
+                    <a id="swProjectVisit"
+                       class="fg-visit"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       hidden>
+
+                        Explore Software ↗
+
+                    </a>
+
+                </div>
+
+                <div class="fg-statistics">
+
+                    <div class="fg-stat">
+
+                        <span>CLIENT</span>
+
+                        <strong id="swProjectClient">—</strong>
+
+                    </div>
+
+                    <div class="fg-stat">
+
+                        <span>DEVELOPMENT COST</span>
+
+                        <strong id="swProjectPrice">—</strong>
+
+                    </div>
+
+                    <div class="fg-stat">
+
+                        <span>COMPLETION TIME</span>
+
+                        <strong id="swProjectDuration">—</strong>
+
+                    </div>
+
+                    <div class="fg-stat">
+
+                        <span>PROJECT STATUS</span>
+
+                        <strong id="swProjectStatus">—</strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNOLOGIES -->
+
+        <section class="service-section"
+                 id="technologies">
+
+            <div class="section-label">
+
+                04 / SOFTWARE TECHNOLOGY STACK
+
+            </div>
+
+            <h2>
+
+                Powered by <span>Technology.</span>
+
+            </h2>
+
+            <p class="section-description">
+
+                Technology options selected according
+                to each project's requirements.
+
+            </p>
+
+            <div class="technology-grid">
+
+                <article class="technology-card">
+
+                    <div class="tech-icon css-icon">Py</div>
+
+                    <h3>Python</h3>
+
+                    <p>Software and Automation</p>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <div class="tech-icon js-icon">JS</div>
+
+                    <h3>JavaScript</h3>
+
+                    <p>Application Logic</p>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <div class="tech-icon node-icon">JS</div>
+
+                    <h3>Node.js</h3>
+
+                    <p>Backend Development</p>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <div class="tech-icon react-icon">⚛</div>
+
+                    <h3>React</h3>
+
+                    <p>Frontend Applications</p>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <div class="tech-icon mysql-icon">▤</div>
+
+                    <h3>MySQL</h3>
+
+                    <p>Relational Databases</p>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <div class="tech-icon html-icon">C++</div>
+
+                    <h3>C++</h3>
+
+                    <p>Application Development</p>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <div class="tech-icon node-icon">API</div>
+
+                    <h3>REST API</h3>
+
+                    <p>System Communication</p>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <div class="tech-icon github-icon">⌘</div>
+
+                    <h3>GitHub</h3>
+
+                    <p>Version Control</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- DEVELOPMENT PROCESS -->
+
+        <section class="service-section process-section"
+                 id="process">
+
+            <div class="section-label">
+
+                05 / SOFTWARE DEVELOPMENT PIPELINE
+
+            </div>
+
+            <h2>
+
+                From Concept to <span>Execution.</span>
+
+            </h2>
+
+            <p class="section-description">
+
+                A structured approach to building
+                reliable and maintainable software.
+
+            </p>
+
+            <div class="process-grid">
+
+                <article class="process-card">
+
+                    <div class="process-number">01</div>
+                    <div class="process-icon">◎</div>
+
+                    <h3>Requirement Analysis</h3>
+
+                    <p>
+
+                        Understand business operations,
+                        requirements and objectives.
+
+                    </p>
+
+                </article>
+
+                <article class="process-card">
+
+                    <div class="process-number">02</div>
+                    <div class="process-icon">⬡</div>
+
+                    <h3>System Architecture</h3>
+
+                    <p>
+
+                        Design software modules,
+                        databases and system connections.
+
+                    </p>
+
+                </article>
+
+                <article class="process-card">
+
+                    <div class="process-number">03</div>
+                    <div class="process-icon">◇</div>
+
+                    <h3>UI/UX Design</h3>
+
+                    <p>
+
+                        Create intuitive interfaces
+                        and application workflows.
+
+                    </p>
+
+                </article>
+
+                <article class="process-card">
+
+                    <div class="process-number">04</div>
+                    <div class="process-icon">&lt;/&gt;</div>
+
+                    <h3>Development</h3>
+
+                    <p>
+
+                        Build application modules
+                        and integrate required services.
+
+                    </p>
+
+                </article>
+
+                <article class="process-card">
+
+                    <div class="process-number">05</div>
+                    <div class="process-icon">✓</div>
+
+                    <h3>Testing</h3>
+
+                    <p>
+
+                        Evaluate functionality,
+                        reliability and performance.
+
+                    </p>
+
+                </article>
+
+                <article class="process-card">
+
+                    <div class="process-number">06</div>
+                    <div class="process-icon">↗</div>
+
+                    <h3>Deployment</h3>
+
+                    <p>
+
+                        Deliver the approved software
+                        and arrange ongoing support.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+
+        <section class="service-section faq-section"
+                 id="faq">
+
+            <div class="section-label">
+
+                06 / KNOWLEDGE BASE
+
+            </div>
+
+            <h2>
+
+                Frequently Asked <span>Questions.</span>
+
+            </h2>
+
+            <div class="faq-container">
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        How much does custom software cost?
+
+                    </summary>
+
+                    <p>
+
+                        Our proposed starter package begins
+                        at ₹9,999. Final pricing depends
+                        on features, modules and complexity.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Can you develop software for my shop?
+
+                    </summary>
+
+                    <p>
+
+                        We can discuss billing, inventory,
+                        reporting and shop management
+                        software based on your requirements.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Can the software work offline?
+
+                    </summary>
+
+                    <p>
+
+                        Offline functionality can be included
+                        when the application architecture
+                        and requirements support it.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Can I access my software online?
+
+                    </summary>
+
+                    <p>
+
+                        Web-based applications can be deployed
+                        online using suitable hosting
+                        and authentication systems.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Do you provide database integration?
+
+                    </summary>
+
+                    <p>
+
+                        Database integration can be included
+                        according to the agreed project scope.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Can you update the software later?
+
+                    </summary>
+
+                    <p>
+
+                        Additional features, bug fixes and
+                        maintenance can be arranged separately.
+
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="service-cta"
+                 id="contact">
+
+            <div class="cta-glow"
+                 aria-hidden="true"></div>
+
+            <div class="section-label">
+
+                ✧ INITIATE YOUR SOFTWARE PROJECT
+
+            </div>
+
+            <h2>
+
+                Build Smarter.
+
+                <br>
+
+                <span>Operate Better.</span>
+
+            </h2>
+
+            <p>
+
+                Transform your business with software
+                designed around your vision.
+
+            </p>
+
+            <div class="cta-buttons">
+
+                <a href="../index.html#contact"
+                   class="primary-btn">
+
+                    ☎ Book a Call
+
+                </a>
+
+                <a href="../index.html#services"
+                   class="secondary-btn">
+
+                    Explore Other Services ↗
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="service-footer">
+
+        <div class="footer-brand">ALOE</div>
+
+        <p>DIGITAL SOLUTION</p>
+
+        <p>Infinite Ideas. Limitless Possibilities.</p>
+
+        <div class="footer-links">
+
+            <a href="../index.html">Home</a>
+
+            <a href="../index.html#services">Services</a>
+
+            <a href="../index.html#team">Our Team</a>
+
+            <a href="../index.html#contact">Contact</a>
+
+        </div>
+
+        <div class="footer-line"></div>
+
+        <p>
+
+            &copy; 2026 Aloe Digital Solution.
+            All rights reserved.
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

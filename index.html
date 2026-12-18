@@ -1,0 +1,1002 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Aloe Digital Solution - Website development, software development, UI/UX design and digital solutions.">
+
+    <meta name="theme-color" content="#030c08">
+
+    <title>Aloe Digital Solution</title>
+
+    <link rel="stylesheet" href="style.css">
+
+   <!-- THREE.JS 3D ENGINE -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+    defer>
+</script>
+
+<!-- MAIN WEBSITE JAVASCRIPT -->
+
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- OPENING ANIMATION BACKGROUND -->
+
+    <div id="intro" aria-hidden="true"></div>
+
+
+    <!-- ANIMATED ALOE LOGO -->
+
+    <div id="animatedLogo" aria-hidden="true">
+
+        <svg class="aloe-animation"
+             viewBox="0 0 400 340"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <defs>
+
+                <linearGradient id="leafGradient"
+                                x1="0%" y1="100%"
+                                x2="100%" y2="0%">
+
+                    <stop offset="0%"
+                          class="gradient-start"/>
+
+                    <stop offset="50%"
+                          class="gradient-middle"/>
+
+                    <stop offset="100%"
+                          class="gradient-end"/>
+
+                </linearGradient>
+
+            </defs>
+
+            <!-- Shadow -->
+
+            <ellipse class="logo-shadow"
+                     cx="200"
+                     cy="240"
+                     rx="66"
+                     ry="7"/>
+
+            <!-- Aloe Leaves -->
+
+            <g class="aloe-leaves"
+               fill="url(#leafGradient)">
+
+                <path class="leaf leaf-1"
+                      d="M200 238 Q177 180 200 48 Q216 158 200 238Z"/>
+
+                <path class="leaf leaf-2"
+                      d="M200 238 Q149 205 145 98 Q188 154 200 238Z"/>
+
+                <path class="leaf leaf-3"
+                      d="M200 238 Q202 150 260 78 Q243 181 200 238Z"/>
+
+                <path class="leaf leaf-4"
+                      d="M200 238 Q139 238 110 125 Q165 168 200 238Z"/>
+
+                <path class="leaf leaf-5"
+                      d="M200 238 Q223 162 300 125 Q254 219 200 238Z"/>
+
+                <path class="leaf leaf-6"
+                      d="M200 238 Q145 248 94 185 Q152 200 200 238Z"/>
+
+                <path class="leaf leaf-7"
+                      d="M200 238 Q241 193 306 184 Q263 248 200 238Z"/>
+
+            </g>
+
+            <!-- Circular Border -->
+
+            <path class="logo-ring"
+                  d="M189 66 A96 96 0 1 0 290 210"
+                  pathLength="100"
+                  fill="none"
+                  stroke-width="5"
+                  stroke-linecap="round"/>
+
+            <!-- Company Name -->
+
+            <text id="aloe-text"
+                  x="200"
+                  y="290"
+                  text-anchor="middle"
+                  font-size="39"
+                  font-weight="700"
+                  letter-spacing="17">
+            </text>
+
+            <text id="digital-text"
+                  x="200"
+                  y="315"
+                  text-anchor="middle"
+                  font-size="10"
+                  letter-spacing="5">
+            </text>
+
+        </svg>
+
+    </div>
+
+
+    <!-- ===================================
+         MAIN WEBSITE
+    ==================================== -->
+
+    <main id="website">
+
+        <!-- NAVIGATION BAR -->
+
+        <header class="navbar">
+
+            <a href="#home"
+               class="brand"
+               id="brandTarget"
+               aria-label="Aloe Digital Solution Home">
+
+            </a>
+
+            <!-- MOBILE MENU -->
+
+            <button type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <!-- NAVIGATION LINKS -->
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="#home">Home</a>
+
+                <a href="#services">Our Services</a>
+
+                <a href="#projects">Our Projects</a>
+
+                <a href="#team">Our Team</a>
+
+                <a href="#contact"
+                   class="contact-btn">
+
+                    Contact Us ↗
+
+                </a>
+
+                <!-- BOOK A CALL BUTTON -->
+
+                <button type="button"
+                        class="book-call-btn"
+                        id="openBooking">
+
+                    ☎ Book a Call
+
+                </button>
+
+            </nav>
+
+        </header>
+
+
+        <!-- ===================================
+             GALACTIC UNIVERSE HOME
+        ==================================== -->
+
+        <section class="hero" id="home">
+
+            <canvas id="galaxyCanvas"
+                    aria-hidden="true">
+            </canvas>
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+
+                    ✧ BEYOND DIGITAL BOUNDARIES
+
+                </div>
+
+                <h1>
+
+                    Infinite Ideas.<br>
+
+                    Limitless<br>
+
+                    <span>Possibilities.</span>
+
+                </h1>
+
+                <p>
+
+                    We engineer the future through innovative
+                    websites, intelligent software and
+                    extraordinary digital experiences.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#services"
+                       class="primary-btn">
+
+                        Explore Our Universe ↗
+
+                    </a>
+
+                    <a href="#contact"
+                       class="secondary-btn">
+
+                        Start a Project
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNOLOGY STRIP -->
+
+        <div class="technology-strip">
+
+            <span>✧ INNOVATION</span>
+
+            <span>✧ ENGINEERING</span>
+
+            <span>✧ CREATIVITY</span>
+
+            <span>✧ GROWTH</span>
+
+        </div>
+
+
+        <!-- ===================================
+             OUR SERVICES
+        ==================================== -->
+
+<!-- =========================================
+     3D HYBRID BLACK HOLE - OUR SERVICES
+========================================= -->
+
+<section id="services" class="blackhole-section">
+
+    <!-- SECTION HEADER -->
+
+    <div class="bh-header">
+
+        <div class="bh-label">
+            <span class="bh-live-dot"></span>
+            01 / THE DIGITAL UNIVERSE
+        </div>
+
+        <h2>Our <span>Services.</span></h2>
+
+        <p>
+            Eight dimensions of innovation.
+            One universe of possibilities.
+        </p>
+
+    </div>
+
+
+    <!-- 3D BLACK HOLE EXPERIENCE -->
+
+    <div class="bh-universe" id="bhUniverse">
+
+        <!-- THREE.JS CANVAS -->
+
+        <div id="blackholeCanvas"
+             aria-hidden="true">
+        </div>
+
+
+        <!-- HUD INTERFACE -->
+
+        <div class="bh-hud bh-hud-left">
+
+            <span>ALOE SYSTEM / 01</span>
+
+            <span>GRAVITATIONAL FIELD</span>
+
+            <span class="bh-online">
+                ● SYSTEM ONLINE
+            </span>
+
+        </div>
+
+        <div class="bh-hud bh-hud-right">
+
+            <span>DIMENSIONS: 08</span>
+
+            <span>ENERGY: ACTIVE</span>
+
+            <span>CORE: STABLE</span>
+
+        </div>
+
+
+        <!-- ORBITING SERVICE BUTTONS -->
+
+        <div id="bhNodes" class="bh-nodes">
+
+            <button class="bh-node"
+                    data-service="0"
+                    aria-pressed="true">
+
+                <span class="bh-node-icon">&lt;/&gt;</span>
+                <span>Website Development</span>
+
+            </button>
+
+            <button class="bh-node"
+                    data-service="1"
+                    aria-pressed="false">
+
+                <span class="bh-node-icon">⌘</span>
+                <span>Software Development</span>
+
+            </button>
+
+            <button class="bh-node"
+                    data-service="2"
+                    aria-pressed="false">
+
+                <span class="bh-node-icon">◇</span>
+                <span>UI/UX Design</span>
+
+            </button>
+
+            <button class="bh-node"
+                    data-service="3"
+                    aria-pressed="false">
+
+                <span class="bh-node-icon">▯</span>
+                <span>Mobile App Development</span>
+
+            </button>
+
+            <button class="bh-node"
+                    data-service="4"
+                    aria-pressed="false">
+
+                <span class="bh-node-icon">⬡</span>
+                <span>3D Websites</span>
+
+            </button>
+
+            <button class="bh-node"
+                    data-service="5"
+                    aria-pressed="false">
+
+                <span class="bh-node-icon">▤</span>
+                <span>E-Commerce</span>
+
+            </button>
+
+            <button class="bh-node"
+                    data-service="6"
+                    aria-pressed="false">
+
+                <span class="bh-node-icon">↗</span>
+                <span>SEO Optimization</span>
+
+            </button>
+
+            <button class="bh-node"
+                    data-service="7"
+                    aria-pressed="false">
+
+                <span class="bh-node-icon">⚙</span>
+                <span>Website Maintenance</span>
+
+            </button>
+
+        </div>
+
+
+        <!-- BOTTOM HUD -->
+
+        <div class="bh-universe-caption">
+
+            <span>✧</span>
+
+            SELECT A SERVICE TO EXPLORE
+
+            <span>✧</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- SERVICE INFORMATION PANEL -->
+
+    <div class="bh-information"
+         id="bhInformation">
+
+        <div class="bh-info-icon"
+             id="bhInfoIcon">
+
+            &lt;/&gt;
+
+        </div>
+
+        <div class="bh-info-content"
+             aria-live="polite">
+
+            <div class="bh-service-number"
+                 id="bhServiceNumber">
+
+                DIMENSION 01 / 08
+
+            </div>
+
+            <h3 id="bhServiceTitle">
+                Website Development
+            </h3>
+
+            <p id="bhServiceDescription">
+                Modern, responsive websites designed
+                for performance and business growth.
+            </p>
+
+            <div id="bhServiceFeatures"
+                 class="bh-features">
+            </div>
+
+            <a href="#contact"
+               class="bh-explore-btn">
+
+                Start a Project ↗
+
+            </a>
+
+        </div>
+
+        <!-- SERVICE NAVIGATION -->
+
+        <div class="bh-controls">
+
+            <button type="button"
+                    id="bhPrevious"
+                    aria-label="Previous service">
+
+                ←
+
+            </button>
+
+            <span id="bhCounter">
+                01 / 08
+            </span>
+
+            <button type="button"
+                    id="bhNext"
+                    aria-label="Next service">
+
+                →
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+        
+
+
+        <!-- ===================================
+             OUR PROJECTS
+        ==================================== -->
+
+        <section class="page-section" id="projects">
+
+            <div class="section-label">
+
+                02 / OUR WORK
+
+            </div>
+
+            <h2>Our <span>Projects.</span></h2>
+
+            <p class="section-description">
+
+                Turning creative ideas into digital reality.
+
+            </p>
+
+            <div class="project-placeholder">
+
+                <div class="service-icon">◈</div>
+
+                <h3>Project Showcase</h3>
+
+                <p>
+
+                    Our project portfolio is coming soon.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================
+             OUR TEAM
+        ==================================== -->
+
+        <section class="page-section" id="team">
+
+            <div class="section-label">
+
+                03 / THE PEOPLE BEHIND ALOE
+
+            </div>
+
+            <h2>Our <span>Team.</span></h2>
+
+            <p class="section-description">
+
+                Different talents. One digital vision.
+
+            </p>
+
+            <div class="team-grid">
+
+                <article class="team-card">
+
+                    <div class="team-avatar">C</div>
+
+                    <h3>Chandru</h3>
+
+                    <p>Frontend Developer</p>
+
+                </article>
+
+                <article class="team-card">
+
+                    <div class="team-avatar">AS</div>
+
+                    <h3>AP Santhosh</h3>
+
+                    <p>Backend Developer</p>
+
+                </article>
+
+                <article class="team-card">
+
+                    <div class="team-avatar">SS</div>
+
+                    <h3>Sri Sankar</h3>
+
+                    <p>UI/UX Developer</p>
+
+                </article>
+
+                <article class="team-card">
+
+                    <div class="team-avatar">S</div>
+
+                    <h3>Siddharth S</h3>
+
+                    <p>SEO &amp; Maintenance</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================
+             CONTACT US
+        ==================================== -->
+
+        <section class="page-section" id="contact">
+
+            <div class="section-label">
+
+                04 / LET'S CONNECT
+
+            </div>
+
+            <h2>Contact <span>Us.</span></h2>
+
+            <p class="section-description">
+
+                Have an idea? Let's turn it into reality.
+
+            </p>
+
+            <div class="contact-grid">
+
+                <article class="service-card">
+
+                    <div class="service-icon">✉</div>
+
+                    <h3>Email Us</h3>
+
+                    <p>Company email coming soon.</p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <div class="service-icon">☏</div>
+
+                    <h3>Call Us</h3>
+
+                    <p>Business number coming soon.</p>
+
+                </article>
+
+                <!-- BOOK A CALL CONTACT CARD -->
+
+                <article class="service-card">
+
+                    <div class="service-icon">☎</div>
+
+                    <h3>Book a Call</h3>
+
+                    <p>
+
+                        Tell us about your business and
+                        request a callback from our team.
+
+                    </p>
+
+                    <button type="button"
+                            class="book-call-btn"
+                            data-open-booking
+                            style="margin-top: 20px;">
+
+                        Book a Call ↗
+
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================
+             FOOTER
+        ==================================== -->
+
+        <footer class="footer">
+
+            <div class="footer-brand">ALOE</div>
+
+            <p>Growing Ideas Into Digital Reality.</p>
+
+            <div class="footer-line"></div>
+
+            <p>© 2026 Aloe Digital Solution.</p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ===================================
+         BOOK A CALL POPUP
+    ==================================== -->
+
+    <dialog id="bookingModal"
+            class="booking-modal"
+            aria-labelledby="bookingTitle">
+
+        <div class="booking-container">
+
+            <!-- CLOSE BUTTON -->
+
+            <button type="button"
+                    class="booking-close"
+                    id="closeBooking"
+                    aria-label="Close booking">
+
+                &times;
+
+            </button>
+
+
+            <!-- BOOKING TITLE -->
+
+            <div class="booking-label">
+
+                ✧ ALOE DIGITAL SOLUTION
+
+            </div>
+
+            <h2 id="bookingTitle">
+
+                Book a <span>Call.</span>
+
+            </h2>
+
+            <p class="booking-description">
+
+                Tell us about your business.
+                Let's build something together.
+
+            </p>
+
+
+            <!-- BOOKING FORM -->
+
+            <form id="bookingForm" method="dialog">
+
+                <!-- CLIENT NAME -->
+
+                <div class="booking-field">
+
+                    <label for="clientName">
+
+                        Full Name *
+
+                    </label>
+
+                    <input type="text"
+                           id="clientName"
+                           name="name"
+                           placeholder="Enter your full name"
+                           autocomplete="name"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+
+                <!-- COMPANY / SHOP NAME -->
+
+                <div class="booking-field">
+
+                    <label for="companyName">
+
+                        Company / Shop Name *
+
+                    </label>
+
+                    <input type="text"
+                           id="companyName"
+                           name="company"
+                           placeholder="Enter your business name"
+                           autocomplete="organization"
+                           maxlength="150"
+                           required>
+
+                </div>
+
+
+                <!-- EMAIL ID -->
+
+                <div class="booking-field">
+
+                    <label for="clientEmail">
+
+                        Email ID *
+
+                    </label>
+
+                    <input type="email"
+                           id="clientEmail"
+                           name="email"
+                           placeholder="Enter your email address"
+                           autocomplete="email"
+                           maxlength="254"
+                           required>
+
+                </div>
+
+
+                <!-- PHONE NUMBER -->
+
+                <div class="booking-field">
+
+                    <label for="clientPhone">
+
+                        Phone Number *
+
+                    </label>
+
+                    <input type="tel"
+                           id="clientPhone"
+                           name="phone"
+                           placeholder="+91 Mobile Number"
+                           autocomplete="tel"
+                           maxlength="16"
+                           required>
+
+                </div>
+
+
+                <!-- SERVICE REQUIRED -->
+
+                <div class="booking-field">
+
+                    <label for="clientService">
+
+                        Service Required *
+
+                    </label>
+
+                    <select id="clientService"
+                            name="service"
+                            required>
+
+                        <option value="">
+
+                            Select your service
+
+                        </option>
+
+                        <option>Website Development</option>
+
+                        <option>Software Development</option>
+
+                        <option>UI/UX Design</option>
+
+                        <option>Mobile App Development</option>
+
+                        <option>3D Website Development</option>
+
+                        <option>E-Commerce Website</option>
+
+                        <option>SEO Optimization</option>
+
+                        <option>Website Maintenance</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- PROJECT REQUIREMENTS -->
+
+                <div class="booking-field">
+
+                    <label for="clientMessage">
+
+                        Project Requirements
+
+                    </label>
+
+                    <textarea id="clientMessage"
+                              name="message"
+                              rows="4"
+                              maxlength="2000"
+                              placeholder="Tell us about your project..."></textarea>
+
+                </div>
+
+
+                <!-- PREFERRED CALLBACK TIME -->
+
+                <div class="booking-field">
+
+                    <label for="callbackTime">
+
+                        Preferred Callback Time
+
+                    </label>
+
+                    <select id="callbackTime"
+                            name="callbackTime">
+
+                        <option value="anytime">
+
+                            Anytime
+
+                        </option>
+
+                        <option value="morning">
+
+                            Morning (9 AM - 12 PM)
+
+                        </option>
+
+                        <option value="afternoon">
+
+                            Afternoon (12 PM - 4 PM)
+
+                        </option>
+
+                        <option value="evening">
+
+                            Evening (4 PM - 7 PM)
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- CLIENT CONSENT -->
+
+                <div class="booking-consent">
+
+                    <input type="checkbox"
+                           id="clientConsent"
+                           name="consent"
+                           required>
+
+                    <label for="clientConsent">
+
+                        I agree to receive a phone call
+                        from Aloe Digital Solution
+                        regarding my project enquiry.
+
+                    </label>
+
+                </div>
+
+
+                <!-- DEMO NOTICE -->
+
+                <p class="booking-description">
+
+                    Booking system under development.
+                    Please use sample details for testing.
+
+                </p>
+
+
+                <!-- SUBMIT BUTTON -->
+
+                <button type="submit"
+                        class="booking-submit"
+                        id="bookingSubmit">
+
+                    ☎ Request a Callback
+
+                </button>
+
+
+                <!-- STATUS MESSAGE -->
+
+                <p id="bookingStatus"
+                   role="status"
+                   aria-live="polite">
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </dialog>
+
+</body>
+
+</html>

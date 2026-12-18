@@ -1,0 +1,3245 @@
+
+/* =========================================
+   ALOE DIGITAL SOLUTION
+   3D WEBSITE DEVELOPMENT
+========================================= */
+
+:root {
+
+    --bg: #030c08;
+    --surface: #091b12;
+    --surface-light: #102d1d;
+
+    --green: #83eaa3;
+    --mint: #a4f5ba;
+
+    --white: #f0fff5;
+    --muted: #a9c3b2;
+
+    --border: rgba(131, 234, 163, 0.20);
+
+    --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+
+}
+
+
+/* RESET */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+    scrollbar-width: none;
+
+}
+
+html::-webkit-scrollbar {
+
+    display: none;
+
+}
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+
+}
+
+button,
+input {
+
+    font: inherit;
+
+}
+
+button {
+
+    cursor: pointer;
+
+}
+
+a {
+
+    text-decoration: none;
+    color: inherit;
+
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+
+    outline: 2px solid var(--mint);
+    outline-offset: 5px;
+
+}
+
+[hidden] {
+
+    display: none !important;
+
+}
+
+::selection {
+
+    background: var(--green);
+    color: var(--bg);
+
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar {
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    min-height: 90px;
+    padding: 15px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    background: rgba(3, 12, 8, 0.93);
+
+    backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid var(--border);
+
+    animation: navigationEntry 0.9s ease both;
+
+}
+
+@keyframes navigationEntry {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(-30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+.brand {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+
+}
+
+.brand img {
+
+    width: 58px;
+    height: 58px;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+    background: #fafbf5;
+
+}
+
+.brand-text {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.brand-text strong {
+
+    font-size: 25px;
+    line-height: 1.1;
+    letter-spacing: 5px;
+
+    color: var(--mint);
+
+}
+
+.brand-text span {
+
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+
+}
+
+.nav-links {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+}
+
+.nav-links a {
+
+    position: relative;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--muted);
+
+    transition: color 0.3s;
+
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+
+    color: var(--green);
+
+}
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--green);
+
+    transition: width 0.3s;
+
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+
+    width: 100%;
+
+}
+
+.back-button {
+
+    padding: 12px 20px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    color: var(--green);
+
+    font-size: 13px;
+
+    white-space: nowrap;
+
+    transition: 0.3s;
+
+}
+
+.back-button:hover {
+
+    background: var(--green);
+    color: var(--bg);
+
+}
+
+.menu-toggle {
+
+    display: none;
+
+    background: transparent;
+    border: none;
+
+    padding: 10px;
+
+}
+
+.menu-toggle span {
+
+    display: block;
+
+    width: 25px;
+    height: 2px;
+
+    margin: 5px 0;
+
+    background: var(--green);
+
+}
+
+
+/* =========================================
+   COMMON ELEMENTS
+========================================= */
+
+.section-label {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--green);
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+}
+
+.live-dot {
+
+    display: inline-block;
+
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--green);
+
+    box-shadow: 0 0 12px var(--green);
+
+    animation: livePulse 2s infinite;
+
+}
+
+@keyframes livePulse {
+
+    50% {
+
+        opacity: 0.45;
+        box-shadow: 0 0 22px var(--green);
+
+    }
+
+}
+
+.primary-btn,
+.secondary-btn {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px 24px;
+
+    min-height: 50px;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.3s;
+
+}
+
+.primary-btn {
+
+    background: var(--green);
+    color: var(--bg);
+
+    border: 1px solid var(--green);
+
+}
+
+.primary-btn:hover {
+
+    background: var(--mint);
+
+    box-shadow: 0 0 30px
+                rgba(131, 234, 163, 0.3);
+
+    transform: translateY(-3px);
+
+}
+
+.secondary-btn {
+
+    background: transparent;
+    color: var(--green);
+
+    border: 1px solid var(--border);
+
+}
+
+.secondary-btn:hover {
+
+    background: rgba(131, 234, 163, 0.08);
+
+    border-color: var(--green);
+
+    transform: translateY(-3px);
+
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+
+    position: relative;
+
+    min-height: calc(100svh - 90px);
+
+    padding: 65px 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    background:
+
+        radial-gradient(
+            ellipse at 75% 50%,
+            rgba(24, 88, 48, 0.20),
+            transparent 55%
+        ),
+
+        var(--bg);
+
+}
+
+#heroBackground {
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+.hero-content {
+
+    flex: 1 1 46%;
+
+    min-width: 0;
+
+    animation: heroEntry 1.2s ease both;
+
+}
+
+@keyframes heroEntry {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+.hero h1 {
+
+    margin: 24px 0;
+
+    font-size: clamp(42px, 5.4vw, 88px);
+
+    line-height: 1.04;
+
+    letter-spacing: -3px;
+
+}
+
+.hero h1 span {
+
+    color: var(--green);
+
+    background: linear-gradient(
+        110deg,
+        #effff5,
+        #83eaa3,
+        #36b86c
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+}
+
+.hero-content > p {
+
+    max-width: 530px;
+
+    font-size: 16px;
+    line-height: 1.9;
+
+    color: var(--muted);
+
+}
+
+.hero-buttons {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 14px;
+
+    margin-top: 30px;
+
+}
+
+.hero-technologies {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 35px;
+
+}
+
+.hero-technologies span {
+
+    padding: 7px 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    color: var(--muted);
+
+    font-size: 9px;
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================
+   QUANTUM WEB REACTOR
+========================================= */
+
+.reactor-container {
+
+    position: relative;
+
+    flex: 1 1 50%;
+
+    min-width: 0;
+
+    max-width: 760px;
+
+    border: 1px solid var(--border);
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    background: radial-gradient(
+        ellipse at center,
+        #103321,
+        #06140c 50%,
+        #030c08 85%
+    );
+
+    box-shadow: var(--shadow);
+
+    animation: heroEntry 1.4s ease both;
+
+}
+
+.reactor-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 22px;
+
+    font-family: monospace;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    color: var(--green);
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+.reactor-online {
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+}
+
+.reactor-stage {
+
+    position: relative;
+
+    width: 100%;
+    height: clamp(320px, 34vw, 530px);
+
+    overflow: hidden;
+
+}
+
+.reactor-stage canvas {
+
+    position: absolute;
+    inset: 0;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    display: block;
+
+}
+
+.reactor-hud {
+
+    position: absolute;
+
+    top: 85px;
+
+    z-index: 3;
+
+    display: flex;
+    flex-direction: column;
+
+    pointer-events: none;
+
+    font-family: monospace;
+
+}
+
+.hud-left {
+
+    left: 20px;
+
+}
+
+.hud-right {
+
+    right: 20px;
+
+    text-align: right;
+
+}
+
+.reactor-hud span {
+
+    font-size: 9px;
+
+    color: var(--muted);
+
+    letter-spacing: 1px;
+
+}
+
+.reactor-hud strong {
+
+    font-size: 12px;
+
+    color: var(--green);
+
+    margin-top: 5px;
+
+}
+
+.reactor-controls {
+
+    position: relative;
+
+    padding: 20px 25px;
+
+    border-top: 1px solid var(--border);
+
+    background: rgba(3, 12, 8, 0.7);
+
+}
+
+.energy-header {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    font-family: monospace;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    color: var(--green);
+
+}
+
+.energy-header strong {
+
+    font-size: 17px;
+
+}
+
+#energySlider {
+
+    width: 100%;
+
+    margin: 18px 0;
+
+    accent-color: var(--green);
+
+    cursor: pointer;
+
+}
+
+.reactor-buttons {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+}
+
+.reactor-buttons button {
+
+    flex: 1;
+
+    min-height: 40px;
+
+    padding: 10px 14px;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    background: var(--surface);
+
+    color: var(--green);
+
+    font-size: 11px;
+
+    transition: 0.3s;
+
+}
+
+.reactor-buttons button:hover {
+
+    border-color: var(--green);
+    background: var(--surface-light);
+
+}
+
+.reactor-buttons .activate-btn {
+
+    flex: 2;
+
+    background: var(--green);
+    color: var(--bg);
+
+    font-weight: 700;
+
+}
+
+.reactor-buttons .activate-btn:hover {
+
+    background: var(--mint);
+
+}
+
+.reactor-caption {
+
+    padding: 12px;
+
+    text-align: center;
+
+    font-family: monospace;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    color: var(--muted);
+
+}
+
+
+/* CSS FALLBACK REACTOR */
+
+.reactor-fallback {
+
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    perspective: 1000px;
+
+}
+
+.fallback-core {
+
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at 35% 30%,
+        #effff5,
+        #83eaa3 25%,
+        #218b4b 60%,
+        #062014
+    );
+
+    box-shadow:
+
+        0 0 40px #83eaa3,
+        0 0 100px #3cce70,
+        0 0 160px #1d683a;
+
+    animation: fallbackPulse 3s ease-in-out infinite;
+
+}
+
+.fallback-ring {
+
+    position: absolute;
+
+    width: 65%;
+    aspect-ratio: 1;
+
+    border: 2px solid var(--green);
+    border-radius: 50%;
+
+    box-shadow:
+
+        0 0 15px rgba(131, 234, 163, 0.5),
+        inset 0 0 15px rgba(131, 234, 163, 0.2);
+
+}
+
+.ring-one {
+
+    animation: fallbackOrbitOne 9s linear infinite;
+
+}
+
+.ring-two {
+
+    width: 75%;
+
+    animation: fallbackOrbitTwo 13s linear infinite;
+
+}
+
+.ring-three {
+
+    width: 85%;
+
+    animation: fallbackOrbitThree 16s linear infinite;
+
+}
+
+@keyframes fallbackPulse {
+
+    50% {
+
+        transform: scale(1.12);
+
+    }
+
+}
+
+@keyframes fallbackOrbitOne {
+
+    from {
+
+        transform: rotateX(65deg) rotateZ(0deg);
+
+    }
+
+    to {
+
+        transform: rotateX(65deg) rotateZ(360deg);
+
+    }
+
+}
+
+@keyframes fallbackOrbitTwo {
+
+    from {
+
+        transform: rotateY(65deg) rotateX(0deg);
+
+    }
+
+    to {
+
+        transform: rotateY(65deg) rotateX(360deg);
+
+    }
+
+}
+
+@keyframes fallbackOrbitThree {
+
+    from {
+
+        transform: rotateX(45deg) rotateY(0deg);
+
+    }
+
+    to {
+
+        transform: rotateX(45deg) rotateY(360deg);
+
+    }
+
+}
+
+.reactor-fallback.paused * {
+
+    animation-play-state: paused;
+
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.statistics {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+
+    padding: 25px 6% 50px;
+
+}
+
+.stat-card {
+
+    padding: 30px 15px;
+
+    text-align: center;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    transition: 0.3s;
+
+}
+
+.stat-card:hover {
+
+    border-color: var(--green);
+
+    transform: translateY(-5px);
+
+}
+
+.stat-card h2 {
+
+    color: var(--green);
+
+    font-size: 40px;
+
+    line-height: 1.2;
+
+}
+
+.stat-card p {
+
+    margin-top: 10px;
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+}
+
+
+/* =========================================
+   COMMON SECTION
+========================================= */
+
+.section {
+
+    padding: 90px 6%;
+
+}
+
+.section-heading {
+
+    max-width: 900px;
+
+    margin: 0 auto 50px;
+
+    text-align: center;
+
+}
+
+.section-heading h2 {
+
+    font-size: clamp(32px, 4.5vw, 60px);
+
+    line-height: 1.15;
+
+    margin: 15px 0;
+
+    letter-spacing: -1.5px;
+
+}
+
+.section-heading p {
+
+    color: var(--muted);
+
+    font-size: 15px;
+
+}
+
+.sample-notice {
+
+    display: block;
+
+    margin-top: 15px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================
+   SERVICE CARDS
+========================================= */
+
+.features-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+
+}
+
+.feature-card {
+
+    position: relative;
+
+    padding: 30px;
+
+    min-height: 235px;
+
+    background: linear-gradient(
+        145deg,
+        #10271a,
+        #07140d
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition: 0.35s;
+
+}
+
+.feature-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -60px;
+    right: -60px;
+
+    width: 150px;
+    height: 150px;
+
+    border-radius: 50%;
+
+    background: rgba(131, 234, 163, 0.07);
+
+    filter: blur(25px);
+
+    pointer-events: none;
+
+}
+
+.feature-card:hover {
+
+    border-color: var(--green);
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 15px 35px
+                rgba(45, 172, 89, 0.09);
+
+}
+
+.feature-icon {
+
+    width: 52px;
+    height: 52px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(131, 234, 163, 0.08);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    font-family: monospace;
+
+    font-size: 20px;
+
+    color: var(--green);
+
+    margin-bottom: 20px;
+
+}
+
+.feature-card h3 {
+
+    font-size: 19px;
+
+    margin-bottom: 12px;
+
+}
+
+.feature-card p {
+
+    font-size: 14px;
+
+    color: var(--muted);
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   PRICING
+========================================= */
+
+.pricing-section {
+
+    background: radial-gradient(
+        ellipse at center,
+        rgba(29, 100, 54, 0.12),
+        transparent 70%
+    );
+
+}
+
+.pricing-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    align-items: stretch;
+
+}
+
+.pricing-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 35px 28px;
+
+    background: linear-gradient(
+        160deg,
+        #10291b,
+        #07140d
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    transition: border-color 0.3s,
+                box-shadow 0.3s,
+                transform 0.3s;
+
+}
+
+.pricing-card:hover {
+
+    border-color: var(--green);
+
+    transform: translateY(-6px);
+
+}
+
+.pricing-card.featured {
+
+    border-color: var(--green);
+
+    box-shadow: 0 0 35px
+                rgba(131, 234, 163, 0.10);
+
+}
+
+.popular-tag {
+
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: var(--green);
+    color: var(--bg);
+
+    border-radius: 20px;
+
+    padding: 7px 14px;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+
+}
+
+.package-tag {
+
+    color: var(--green);
+
+    font-family: monospace;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+}
+
+.pricing-icon {
+
+    display: grid;
+    place-items: center;
+
+    width: 70px;
+    height: 70px;
+
+    margin: 22px 0;
+
+    background: rgba(131, 234, 163, 0.07);
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    color: var(--green);
+
+    font-size: 40px;
+
+}
+
+.pricing-card h3 {
+
+    font-size: 27px;
+
+}
+
+.pricing-card > p {
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    margin: 8px 0;
+
+}
+
+.package-price {
+
+    padding: 24px 0;
+
+    margin: 15px 0;
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+
+}
+
+.package-price span {
+
+    font-size: 12px;
+
+    color: var(--muted);
+
+}
+
+.package-price h2 {
+
+    color: var(--green);
+
+    font-size: clamp(32px, 3.4vw, 48px);
+
+    line-height: 1.3;
+
+}
+
+.package-features {
+
+    list-style: none;
+
+    flex: 1;
+
+    margin: 10px 0 30px;
+
+}
+
+.package-features li {
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 10px;
+
+    padding: 8px 0;
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+}
+
+.package-features li::before {
+
+    content: "✓";
+
+    color: var(--green);
+
+    font-weight: 700;
+
+}
+
+.package-button {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 14px;
+
+    text-align: center;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    color: var(--green);
+
+    font-weight: 700;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+
+}
+
+.featured .package-button,
+.package-button:hover {
+
+    background: var(--green);
+    color: var(--bg);
+
+}
+
+.pricing-note {
+
+    text-align: center;
+
+    max-width: 850px;
+
+    margin: 25px auto 0;
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================
+   DIMENSIONAL PORTALS
+========================================= */
+
+.portal-universe {
+
+    position: relative;
+
+    height: 620px;
+
+    border: 1px solid var(--border);
+    border-radius: 28px;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    background: radial-gradient(
+        ellipse at 50% 55%,
+        #163c27,
+        #07160e 50%,
+        #030c08 85%
+    );
+
+}
+
+#portalCanvas {
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+.portal-floor {
+
+    position: absolute;
+
+    width: 180%;
+    height: 550px;
+
+    left: -40%;
+    bottom: -230px;
+
+    transform: perspective(600px) rotateX(60deg);
+
+    background-image:
+
+        linear-gradient(
+            rgba(131, 234, 163, 0.09) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(131, 234, 163, 0.09) 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+
+    mask-image: linear-gradient(
+        transparent,
+        black 30%
+    );
+
+    pointer-events: none;
+
+}
+
+.portal-glow {
+
+    position: absolute;
+
+    width: 60%;
+    height: 200px;
+
+    left: 20%;
+    bottom: 90px;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(131, 234, 163, 0.12),
+        transparent 70%
+    );
+
+    filter: blur(20px);
+
+    pointer-events: none;
+
+}
+
+.portal-indicator,
+.portal-counter {
+
+    position: absolute;
+
+    top: 25px;
+
+    z-index: 5;
+
+    color: var(--green);
+
+    font-family: monospace;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+}
+
+.portal-indicator {
+
+    left: 25px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.portal-counter {
+
+    right: 25px;
+
+}
+
+.portal-stage {
+
+    position: absolute;
+
+    inset: 65px 0 120px;
+
+    perspective: 1200px;
+
+    transform-style: preserve-3d;
+
+}
+
+.portal-card {
+
+    --portal-color: #83eaa3;
+
+    position: absolute;
+
+    top: 20px;
+
+    left: 50%;
+
+    width: 29%;
+    max-width: 350px;
+
+    height: calc(100% - 30px);
+
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    color: var(--white);
+
+    transition:
+
+        transform 0.8s cubic-bezier(.2,.7,.2,1),
+        opacity 0.8s;
+
+    transform-style: preserve-3d;
+
+}
+
+.portal-float {
+
+    width: 100%;
+    height: 100%;
+
+    animation: portalFloat 5s ease-in-out infinite;
+
+}
+
+@keyframes portalFloat {
+
+    50% {
+
+        transform: translateY(-10px);
+
+    }
+
+}
+
+.portal-gate {
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 88%;
+
+    border: 3px solid var(--portal-color);
+
+    border-radius: 48% 48% 10% 10%;
+
+    background: radial-gradient(
+        ellipse at center,
+        #173d28,
+        #06130c 70%
+    );
+
+    box-shadow:
+
+        0 0 12px var(--portal-color),
+        inset 0 0 35px rgba(131, 234, 163, 0.15);
+
+    overflow: hidden;
+
+}
+
+.portal-gate::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 9px;
+
+    border: 1px dashed var(--portal-color);
+
+    border-radius: inherit;
+
+    opacity: 0.6;
+
+    animation: gatePulse 3s ease-in-out infinite;
+
+    pointer-events: none;
+
+}
+
+@keyframes gatePulse {
+
+    50% {
+
+        opacity: 0.2;
+
+        box-shadow: inset 0 0 30px
+                    var(--portal-color);
+
+    }
+
+}
+
+.portal-gate::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 200%;
+    height: 200%;
+
+    top: -50%;
+    left: -50%;
+
+    background: conic-gradient(
+        transparent 0deg,
+        transparent 300deg,
+        rgba(131, 234, 163, 0.10) 340deg,
+        transparent 360deg
+    );
+
+    animation: gateRotate 9s linear infinite;
+
+    pointer-events: none;
+
+}
+
+@keyframes gateRotate {
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+.portal-card.active .portal-gate {
+
+    box-shadow:
+
+        0 0 20px var(--portal-color),
+        0 0 45px rgba(131, 234, 163, 0.2),
+        inset 0 0 45px rgba(131, 234, 163, 0.2);
+
+}
+
+.portal-screen {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 78%;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    background: #08190f;
+
+    box-shadow: 0 15px 35px
+                rgba(0, 0, 0, 0.7);
+
+}
+
+.portal-browser {
+
+    display: flex;
+    align-items: center;
+
+    gap: 4px;
+
+    padding: 9px;
+
+    background: #173423;
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+.browser-dot {
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: var(--portal-color);
+
+}
+
+.browser-address {
+
+    margin-left: auto;
+
+    color: var(--muted);
+
+    font-size: 8px;
+
+}
+
+.portal-preview {
+
+    position: relative;
+
+    min-height: 180px;
+
+    padding: 18px 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    overflow: hidden;
+
+    background: radial-gradient(
+        circle at 80% 25%,
+        #1e5031,
+        #07160e 65%
+    );
+
+    text-align: left;
+
+}
+
+.portal-preview small {
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    color: var(--muted);
+
+}
+
+.portal-preview h3 {
+
+    position: relative;
+
+    z-index: 2;
+
+    font-size: clamp(14px, 2vw, 27px);
+
+    line-height: 1.15;
+
+    margin: 12px 0;
+
+    color: var(--portal-color);
+
+}
+
+.preview-line {
+
+    width: 80%;
+    height: 3px;
+
+    margin: 4px 0;
+
+    border-radius: 4px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+}
+
+.preview-line.short {
+
+    width: 55%;
+
+}
+
+.preview-button {
+
+    width: fit-content;
+
+    padding: 5px 9px;
+
+    margin-top: 12px;
+
+    background: var(--portal-color);
+    color: var(--bg);
+
+    border-radius: 4px;
+
+    font-size: 8px;
+    font-weight: 700;
+
+}
+
+.preview-orb {
+
+    position: absolute;
+
+    right: -25px;
+    top: 15px;
+
+    width: 100px;
+    height: 100px;
+
+    border: 1px solid var(--portal-color);
+
+    border-radius: 50%;
+
+    opacity: 0.3;
+
+    box-shadow: inset 0 0 20px
+                var(--portal-color);
+
+}
+
+.portal-preview img {
+
+    display: block;
+
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+
+}
+
+.portal-name {
+
+    display: block;
+
+    margin-top: 15px;
+
+    font-family: monospace;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    color: var(--portal-color);
+
+}
+
+.portal-controls {
+
+    position: absolute;
+
+    z-index: 10;
+
+    bottom: 60px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+.portal-controls button {
+
+    display: grid;
+    place-items: center;
+
+    width: 48px;
+    height: 48px;
+
+    background: rgba(9, 27, 18, 0.95);
+
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    color: var(--green);
+
+    font-size: 20px;
+
+    transition: 0.3s;
+
+}
+
+.portal-controls button:hover {
+
+    background: var(--green);
+    color: var(--bg);
+
+    box-shadow: 0 0 20px
+                rgba(131, 234, 163, 0.2);
+
+}
+
+.portal-instruction {
+
+    position: absolute;
+
+    bottom: 20px;
+
+    width: 100%;
+
+    padding: 0 15px;
+
+    text-align: center;
+
+    color: var(--muted);
+
+    font-size: 11px;
+
+}
+
+.portal-universe.paused .portal-float,
+.portal-universe.paused .portal-gate::before,
+.portal-universe.paused .portal-gate::after {
+
+    animation-play-state: paused;
+
+}
+
+
+/* =========================================
+   PROJECT DETAILS
+========================================= */
+
+.project-details {
+
+    display: grid;
+
+    grid-template-columns: 1.2fr 1fr;
+
+    gap: 25px;
+
+    margin-top: 25px;
+
+}
+
+.project-description {
+
+    padding: 30px;
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    background: var(--surface);
+
+}
+
+.project-description h3 {
+
+    font-size: clamp(24px, 3vw, 34px);
+
+    margin: 15px 0;
+
+    line-height: 1.2;
+
+}
+
+.project-description p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+.project-technologies {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin: 20px 0;
+
+}
+
+.project-technologies span {
+
+    padding: 7px 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    color: var(--green);
+
+    font-size: 11px;
+
+}
+
+.project-statistics {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+}
+
+.project-stat {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 22px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+}
+
+.project-stat span {
+
+    font-size: 10px;
+    letter-spacing: 1px;
+
+    color: var(--muted);
+
+    margin-bottom: 10px;
+
+}
+
+.project-stat strong {
+
+    font-size: 17px;
+
+    color: var(--green);
+
+}
+
+
+/* =========================================
+   TECHNOLOGIES
+========================================= */
+
+.technology-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+.technology-card {
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    background: var(--surface);
+
+    transition: 0.3s;
+
+}
+
+.technology-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: var(--green);
+
+}
+
+.tech-icon {
+
+    display: grid;
+    place-items: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 15px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    font-size: 25px;
+    font-weight: 700;
+
+}
+
+.three-icon { color: #f0fff5; }
+
+.webgl-icon { color: #d65b5b; }
+
+.gsap-icon { color: #83eaa3; }
+
+.js-icon { color: #f7df1e; }
+
+.html-icon { color: #e34f26; }
+
+.css-icon { color: #3295e8; }
+
+.blender-icon { color: #f29a38; }
+
+.gltf-icon { color: #a4f5ba; }
+
+.react-icon { color: #61dafb; }
+
+.technology-card h3 {
+
+    font-size: 18px;
+
+    margin-bottom: 7px;
+
+}
+
+.technology-card p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================
+   DEVELOPMENT PROCESS
+========================================= */
+
+.process-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+
+}
+
+.process-card {
+
+    position: relative;
+
+    padding: 30px;
+
+    background: linear-gradient(
+        145deg,
+        #10291b,
+        #07140d
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    transition: 0.3s;
+
+}
+
+.process-card:hover {
+
+    border-color: var(--green);
+
+    transform: translateY(-5px);
+
+}
+
+.process-number {
+
+    position: absolute;
+
+    top: 20px;
+    right: 20px;
+
+    font-family: monospace;
+
+    font-size: 35px;
+
+    color: rgba(131, 234, 163, 0.16);
+
+}
+
+.process-icon {
+
+    font-size: 30px;
+
+    color: var(--green);
+
+    margin-bottom: 20px;
+
+}
+
+.process-card h3 {
+
+    font-size: 19px;
+
+    margin-bottom: 12px;
+
+}
+
+.process-card p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   FAQ
+========================================= */
+
+.faq-container {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    display: grid;
+
+    gap: 15px;
+
+}
+
+.faq-item {
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    overflow: hidden;
+
+}
+
+.faq-item summary {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 22px;
+
+    cursor: pointer;
+
+    list-style: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+}
+
+.faq-item summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+.faq-item summary::after {
+
+    content: "+";
+
+    color: var(--green);
+
+    font-size: 22px;
+
+}
+
+.faq-item[open] summary::after {
+
+    content: "−";
+
+}
+
+.faq-item[open] {
+
+    border-color: var(--green);
+
+}
+
+.faq-item p {
+
+    padding: 0 22px 22px;
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.service-cta {
+
+    position: relative;
+
+    padding: 110px 6%;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    text-align: center;
+
+    border-top: 1px solid var(--border);
+
+    background: radial-gradient(
+        ellipse at center,
+        #153b24,
+        #030c08 70%
+    );
+
+}
+
+.cta-glow {
+
+    position: absolute;
+
+    z-index: -1;
+
+    width: 450px;
+    height: 450px;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    border: 1px solid
+            rgba(131, 234, 163, 0.08);
+
+    box-shadow:
+
+        0 0 0 60px rgba(131, 234, 163, 0.025),
+        0 0 0 120px rgba(131, 234, 163, 0.015);
+
+}
+
+.service-cta h2 {
+
+    font-size: clamp(38px, 6vw, 80px);
+
+    line-height: 1.1;
+
+    margin: 25px 0;
+
+}
+
+.service-cta h2 span {
+
+    color: var(--green);
+
+}
+
+.service-cta p {
+
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    color: var(--muted);
+
+    font-size: 16px;
+
+}
+
+.cta-buttons {
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 30px;
+
+}
+
+
+/* =========================================
+   FULLY CENTERED FOOTER
+========================================= */
+
+.footer {
+
+    width: 100%;
+
+    padding: 60px 6% 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background: #020805;
+
+    border-top: 1px solid var(--border);
+
+}
+
+.footer-brand {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+}
+
+.footer-brand img {
+
+    display: block;
+
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 15px;
+
+    object-fit: contain;
+
+    border-radius: 15px;
+
+    background: #fafbf5;
+
+}
+
+.footer-brand strong {
+
+    font-size: 34px;
+
+    letter-spacing: 8px;
+
+    padding-left: 8px;
+
+    line-height: 1.2;
+
+    color: var(--green);
+
+}
+
+.footer-brand span {
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    margin-top: 5px;
+
+    color: var(--muted);
+
+}
+
+.footer-tagline {
+
+    margin: 20px 0;
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+}
+
+.footer-links {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    margin: 10px auto 30px;
+
+}
+
+.footer-links a {
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+    transition: color 0.3s;
+
+}
+
+.footer-links a:hover {
+
+    color: var(--green);
+
+}
+
+.footer-line {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    height: 1px;
+
+    background: var(--border);
+
+    margin: 0 auto 25px;
+
+}
+
+.copyright {
+
+    text-align: center;
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1150px) {
+
+    .navbar {
+
+        gap: 15px;
+
+    }
+
+    .nav-links {
+
+        gap: 15px;
+
+    }
+
+    .hero {
+
+        padding: 55px 5%;
+
+        gap: 25px;
+
+    }
+
+    .hero h1 {
+
+        letter-spacing: -2px;
+
+    }
+
+    .section {
+
+        padding: 75px 5%;
+
+    }
+
+    .pricing-card {
+
+        padding: 30px 22px;
+
+    }
+
+}
+
+@media (max-width: 950px) {
+
+    .navbar {
+
+        min-height: 80px;
+
+    }
+
+    .menu-toggle {
+
+        display: block;
+
+        margin-left: auto;
+
+    }
+
+    .nav-links {
+
+        display: none;
+
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        padding: 25px;
+
+        flex-direction: column;
+
+        background: #07160e;
+
+        border-bottom: 1px solid var(--border);
+
+    }
+
+    .nav-links.open {
+
+        display: flex;
+
+    }
+
+    .hero {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        padding: 65px 6%;
+
+    }
+
+    .hero-content {
+
+        width: 100%;
+
+        flex: auto;
+
+        text-align: center;
+
+    }
+
+    .hero-content > p {
+
+        margin: auto;
+
+    }
+
+    .hero h1 {
+
+        font-size: clamp(48px, 8vw, 75px);
+
+    }
+
+    .hero-buttons,
+    .hero-technologies {
+
+        justify-content: center;
+
+    }
+
+    .reactor-container {
+
+        flex: auto;
+
+        width: 100%;
+
+        max-width: 650px;
+
+        margin-top: 15px;
+
+    }
+
+    .reactor-stage {
+
+        height: 450px;
+
+    }
+
+    .statistics {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .features-grid,
+    .process-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .pricing-grid {
+
+        grid-template-columns: 1fr;
+
+        max-width: 650px;
+
+        margin: auto;
+
+        gap: 35px;
+
+    }
+
+    .portal-universe {
+
+        height: 530px;
+
+    }
+
+    .project-details {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .portal-preview {
+
+        min-height: 145px;
+
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    html {
+
+        scroll-padding-top: 85px;
+
+    }
+
+    .navbar {
+
+        min-height: 72px;
+
+        padding: 12px 4%;
+
+        gap: 8px;
+
+    }
+
+    .brand img {
+
+        width: 42px;
+        height: 42px;
+
+        border-radius: 8px;
+
+    }
+
+    .brand {
+
+        gap: 8px;
+
+    }
+
+    .brand-text strong {
+
+        font-size: 20px;
+
+        letter-spacing: 3px;
+
+    }
+
+    .brand-text span {
+
+        font-size: 7px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .back-button {
+
+        padding: 9px 10px;
+
+        font-size: 10px;
+
+    }
+
+    .hero {
+
+        padding: 50px 5%;
+
+        gap: 25px;
+
+    }
+
+    .hero h1 {
+
+        font-size: clamp(40px, 10vw, 58px);
+
+        letter-spacing: -1.5px;
+
+    }
+
+    .hero-content > p {
+
+        font-size: 14px;
+
+    }
+
+    .section-label {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .hero-buttons {
+
+        gap: 10px;
+
+    }
+
+    .primary-btn,
+    .secondary-btn {
+
+        padding: 12px 16px;
+
+        font-size: 11px;
+
+    }
+
+    .hero-technologies {
+
+        margin-top: 25px;
+
+    }
+
+    .reactor-header {
+
+        padding: 15px;
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .reactor-stage {
+
+        height: 320px;
+
+    }
+
+    .reactor-hud {
+
+        top: 65px;
+
+    }
+
+    .hud-left {
+
+        left: 12px;
+
+    }
+
+    .hud-right {
+
+        right: 12px;
+
+    }
+
+    .reactor-hud span {
+
+        font-size: 7px;
+
+    }
+
+    .reactor-hud strong {
+
+        font-size: 10px;
+
+    }
+
+    .reactor-controls {
+
+        padding: 15px;
+
+    }
+
+    .reactor-buttons button {
+
+        padding: 10px 8px;
+
+        font-size: 10px;
+
+    }
+
+    .statistics {
+
+        gap: 12px;
+
+        padding: 15px 5% 25px;
+
+    }
+
+    .stat-card {
+
+        padding: 22px 10px;
+
+    }
+
+    .stat-card h2 {
+
+        font-size: 30px;
+
+    }
+
+    .stat-card p {
+
+        font-size: 11px;
+
+    }
+
+    .section {
+
+        padding: 60px 5%;
+
+    }
+
+    .section-heading {
+
+        margin-bottom: 35px;
+
+    }
+
+    .section-heading h2 {
+
+        font-size: 34px;
+
+    }
+
+    .section-heading p {
+
+        font-size: 13px;
+
+    }
+
+    .features-grid,
+    .process-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+    }
+
+    .feature-card {
+
+        min-height: auto;
+
+        padding: 25px;
+
+    }
+
+    .portal-universe {
+
+        height: 450px;
+
+        border-radius: 18px;
+
+    }
+
+    .portal-indicator,
+    .portal-counter {
+
+        top: 18px;
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .portal-indicator {
+
+        left: 12px;
+
+    }
+
+    .portal-counter {
+
+        right: 12px;
+
+    }
+
+    .portal-stage {
+
+        inset: 45px 0 105px;
+
+    }
+
+    .portal-card {
+
+        width: 55%;
+
+        top: 15px;
+
+    }
+
+    .portal-preview {
+
+        min-height: 120px;
+
+        padding: 10px;
+
+    }
+
+    .portal-preview h3 {
+
+        font-size: 16px;
+
+    }
+
+    .portal-preview small {
+
+        font-size: 7px;
+
+    }
+
+    .portal-name {
+
+        font-size: 9px;
+
+        margin-top: 10px;
+
+    }
+
+    .portal-controls {
+
+        bottom: 48px;
+
+    }
+
+    .portal-controls button {
+
+        width: 40px;
+        height: 40px;
+
+        font-size: 17px;
+
+    }
+
+    .portal-instruction {
+
+        bottom: 14px;
+
+        font-size: 10px;
+
+    }
+
+    .project-description {
+
+        padding: 22px;
+
+    }
+
+    .project-statistics {
+
+        gap: 10px;
+
+    }
+
+    .project-stat {
+
+        padding: 16px 12px;
+
+    }
+
+    .project-stat span {
+
+        font-size: 8px;
+
+    }
+
+    .project-stat strong {
+
+        font-size: 13px;
+
+    }
+
+    .technology-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+    }
+
+    .technology-card {
+
+        padding: 22px 12px;
+
+    }
+
+    .service-cta {
+
+        padding: 75px 5%;
+
+    }
+
+    .footer {
+
+        padding: 45px 5% 20px;
+
+    }
+
+    .footer-links {
+
+        gap: 18px;
+
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+    .ring-one {
+
+        transform: rotateX(65deg);
+
+    }
+
+    .ring-two {
+
+        transform: rotateY(65deg);
+
+    }
+
+    .ring-three {
+
+        transform: rotateX(45deg) rotateY(30deg);
+
+    }
+
+}

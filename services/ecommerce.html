@@ -1,0 +1,1466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="ALOE Digital Solution provides custom e-commerce websites, online stores, marketplaces and digital commerce solutions.">
+
+    <meta name="theme-color" content="#030c08">
+
+    <title>E-Commerce Development | ALOE Digital Solution</title>
+
+    <link rel="stylesheet" href="../css/ecommerce.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+            defer></script>
+
+    <script src="../js/ecommerce.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         NAVIGATION BAR
+    ========================================== -->
+
+    <header class="ec-navbar">
+
+        <a href="../index.html" class="ec-brand">
+
+            <img src="../assets/images/aloe-logo.jpg"
+                 alt="ALOE Logo">
+
+            <div>
+                <strong>ALOE</strong>
+                <span>DIGITAL SOLUTION</span>
+            </div>
+
+        </a>
+
+        <button class="ec-menu-toggle"
+                id="ecMenuToggle"
+                aria-label="Toggle navigation"
+                aria-controls="ecNavLinks"
+                aria-expanded="false">
+
+            ☰
+
+        </button>
+
+        <nav class="ec-nav-links" id="ecNavLinks">
+
+            <a href="#overview">Overview</a>
+
+            <a href="#services">Services</a>
+
+            <a href="#pricing">Pricing</a>
+
+            <a href="#completed-projects">Projects</a>
+
+            <a href="#process">Process</a>
+
+        </nav>
+
+        <a href="../index.html#services"
+           class="ec-back-button">
+
+            ← All Services
+
+        </a>
+
+    </header>
+
+
+    <!-- =========================================
+         VIRTUAL SHOPPING MALL HERO
+    ========================================== -->
+
+    <main>
+
+        <section class="ec-hero" id="overview">
+
+            <canvas id="ecHeroCanvas"
+                    aria-hidden="true"></canvas>
+
+            <div class="ec-hero-content">
+
+                <span class="ec-label">
+
+                    DIMENSION 06 / E-COMMERCE DEVELOPMENT
+
+                </span>
+
+                <h1>
+
+                    Build Your Store.
+
+                    <span>Expand Your World.</span>
+
+                </h1>
+
+                <p>
+
+                    Transform your business into an intelligent
+                    digital shopping experience with powerful,
+                    scalable and beautifully designed
+                    e-commerce solutions.
+
+                </p>
+
+                <div class="ec-hero-buttons">
+
+                    <a href="#pricing"
+                       class="ec-primary-button">
+
+                        Launch Your Store ↗
+
+                    </a>
+
+                    <a href="#completed-projects"
+                       class="ec-secondary-button">
+
+                        Explore Projects
+
+                    </a>
+
+                </div>
+
+                <div class="ec-hero-status">
+
+                    <span class="ec-live-dot"></span>
+
+                    DIGITAL COMMERCE SYSTEM
+
+                </div>
+
+            </div>
+
+
+            <!-- Virtual Shopping Mall -->
+
+            <div class="ec-mall" id="ecMall">
+
+                <div class="ec-mall-heading">
+
+                    <span>ALOE DIGITAL UNIVERSE</span>
+
+                    <strong>VIRTUAL SHOPPING MALL</strong>
+
+                </div>
+
+                <div class="ec-mall-floor"></div>
+
+                <div class="ec-mall-ring ec-ring-one"></div>
+
+                <div class="ec-mall-ring ec-ring-two"></div>
+
+                <div class="ec-mall-ring ec-ring-three"></div>
+
+                <div class="ec-mall-scene">
+
+                    <div class="ec-mall-rotator"
+                         id="ecMallRotator">
+
+                        <!-- Generated using JavaScript -->
+
+                    </div>
+
+                </div>
+
+            
+
+                <div class="ec-mall-controls">
+
+                    <button id="ecMallPrev"
+                            aria-label="Rotate mall left">
+
+                        ←
+
+                    </button>
+
+                    <button id="ecMallPlay"
+                            aria-label="Pause mall rotation">
+
+                        Ⅱ
+
+                    </button>
+
+                    <button id="ecMallNext"
+                            aria-label="Rotate mall right">
+
+                        →
+
+                    </button>
+
+                </div>
+
+                <div class="ec-mall-information"
+                     aria-live="polite">
+
+                    <small>EXPLORE DIGITAL STORES</small>
+
+                    <h3 id="ecMallTitle">Fashion Store</h3>
+
+                    <p id="ecMallDescription">
+
+                        Modern digital fashion shopping experiences.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             COMPANY STATISTICS
+        ====================================== -->
+
+        <section class="ec-statistics">
+
+            <article class="ec-stat-card">
+
+                <h2 id="ecCompletedCount">—</h2>
+
+                <p>Completed Projects</p>
+
+            </article>
+
+            <article class="ec-stat-card">
+
+                <h2 id="ecClientCount">—</h2>
+
+                <p>Happy Clients</p>
+
+            </article>
+
+            <article class="ec-stat-card">
+
+                <h2 id="ecActiveCount">—</h2>
+
+                <p>Active Projects</p>
+
+            </article>
+
+            <article class="ec-stat-card">
+
+                <h2 id="ecExperienceCount">—</h2>
+
+                <p>Years of Experience</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- =====================================
+             ALL 18 E-COMMERCE SERVICES
+        ====================================== -->
+
+        <section class="ec-section" id="services">
+
+            <div class="ec-section-heading">
+
+                <span class="ec-label">
+
+                    01 / DIGITAL COMMERCE SOLUTIONS
+
+                </span>
+
+                <h2>Commerce Without Boundaries.</h2>
+
+                <p>
+
+                    Complete e-commerce solutions designed
+                    for businesses across different industries.
+
+                </p>
+
+            </div>
+
+            <div class="ec-services-grid">
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">01</div>
+
+                    <h3>Custom E-Commerce Website Development</h3>
+
+                    <p>
+
+                        Fully customized online stores built
+                        around your business requirements.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">02</div>
+
+                    <h3>Single-Vendor Online Store</h3>
+
+                    <p>
+
+                        Dedicated online shopping platforms
+                        for individual businesses and brands.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">03</div>
+
+                    <h3>Multi-Vendor Marketplace</h3>
+
+                    <p>
+
+                        Marketplace platforms supporting
+                        multiple sellers and product catalogues.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">04</div>
+
+                    <h3>Fashion and Clothing Store</h3>
+
+                    <p>
+
+                        Fashion stores with size selection,
+                        product filters and collections.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">05</div>
+
+                    <h3>Grocery and Supermarket Store</h3>
+
+                    <p>
+
+                        Digital grocery shopping with inventory
+                        management and delivery options.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">06</div>
+
+                    <h3>Electronics Online Store</h3>
+
+                    <p>
+
+                        Electronics platforms with specifications,
+                        comparisons and product categories.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">07</div>
+
+                    <h3>Jewellery E-Commerce Website</h3>
+
+                    <p>
+
+                        Elegant jewellery catalogues and
+                        premium online shopping experiences.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">08</div>
+
+                    <h3>Furniture Online Store</h3>
+
+                    <p>
+
+                        Furniture shopping platforms with
+                        detailed and immersive product displays.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">09</div>
+
+                    <h3>Food Ordering Website</h3>
+
+                    <p>
+
+                        Digital menus, shopping carts and order
+                        management for restaurants and food stalls.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">10</div>
+
+                    <h3>B2B E-Commerce Platform</h3>
+
+                    <p>
+
+                        Business-to-business platforms with
+                        wholesale catalogues and bulk ordering.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">11</div>
+
+                    <h3>B2C E-Commerce Platform</h3>
+
+                    <p>
+
+                        Customer-focused shopping platforms
+                        for direct-to-consumer businesses.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">12</div>
+
+                    <h3>Product Catalogue Development</h3>
+
+                    <p>
+
+                        Organized product catalogues with
+                        categories, search and filtering.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">13</div>
+
+                    <h3>Shopping Cart and Checkout</h3>
+
+                    <p>
+
+                        Smooth shopping cart experiences
+                        and streamlined checkout workflows.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">14</div>
+
+                    <h3>Payment Gateway Integration</h3>
+
+                    <p>
+
+                        Integration with supported payment
+                        providers and secure hosted checkout.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">15</div>
+
+                    <h3>Inventory Management</h3>
+
+                    <p>
+
+                        Product stock management, availability
+                        tracking and inventory reporting.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">16</div>
+
+                    <h3>Order and Delivery Tracking</h3>
+
+                    <p>
+
+                        Order processing, shipment updates
+                        and delivery tracking integrations.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">17</div>
+
+                    <h3>E-Commerce Admin Dashboard</h3>
+
+                    <p>
+
+                        Centralized management of products,
+                        customers, orders and business reports.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-service-card">
+
+                    <div class="ec-service-icon">18</div>
+
+                    <h3>E-Commerce Website Redesign</h3>
+
+                    <p>
+
+                        Modernize existing online stores
+                        with improved design and usability.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PRICING PACKAGES
+        ====================================== -->
+
+        <section class="ec-section ec-pricing-section"
+                 id="pricing">
+
+            <div class="ec-section-heading">
+
+                <span class="ec-label">
+
+                    02 / COMMERCE PACKAGES
+
+                </span>
+
+                <h2>Choose Your Store.</h2>
+
+                <p>
+
+                    Flexible development packages
+                    for your digital business.
+
+                </p>
+
+            </div>
+
+            <div class="ec-pricing-grid">
+
+
+                <!-- STARTER PACKAGE -->
+
+                <article class="ec-pricing-card">
+
+                    <span class="ec-package-number">
+
+                        COMMERCE UNIT / 01
+
+                    </span>
+
+                    <div class="ec-package-icon">◇</div>
+
+                    <h3>Starter</h3>
+
+                    <p>For small businesses entering online commerce.</p>
+
+                    <div class="ec-price">
+
+                        <span>Starting from</span>
+
+                        <strong>₹9,999</strong>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Basic online store</li>
+
+                        <li>Responsive website design</li>
+
+                        <li>Product catalogue</li>
+
+                        <li>Shopping cart</li>
+
+                        <li>Basic checkout workflow</li>
+
+                        <li>Contact form interface</li>
+
+                        <li>Basic on-page SEO</li>
+
+                        <li>Deployment assistance</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="ec-package-button">
+
+                        Enquire Now ↗
+
+                    </a>
+
+                </article>
+
+
+                <!-- PROFESSIONAL PACKAGE -->
+
+                <article class="ec-pricing-card ec-featured">
+
+                    <span class="ec-popular-tag">
+
+                        PROFESSIONAL PACKAGE
+
+                    </span>
+
+                    <span class="ec-package-number">
+
+                        COMMERCE UNIT / 02
+
+                    </span>
+
+                    <div class="ec-package-icon">⬡</div>
+
+                    <h3>Professional</h3>
+
+                    <p>For growing businesses and established brands.</p>
+
+                    <div class="ec-price">
+
+                        <span>Starting from</span>
+
+                        <strong>₹19,999</strong>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Custom e-commerce website</li>
+
+                        <li>Custom UI/UX design</li>
+
+                        <li>Product search and filters</li>
+
+                        <li>Shopping cart and checkout</li>
+
+                        <li>Payment gateway integration</li>
+
+                        <li>Customer authentication</li>
+
+                        <li>Admin dashboard</li>
+
+                        <li>Order management</li>
+
+                        <li>Inventory management</li>
+
+                        <li>Domain registration assistance</li>
+
+                        <li>Domain configuration</li>
+
+                        <li>SEO-friendly architecture</li>
+
+                        <li>Deployment assistance</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="ec-package-button">
+
+                        Enquire Now ↗
+
+                    </a>
+
+                </article>
+
+
+                <!-- PREMIUM PACKAGE -->
+
+                <article class="ec-pricing-card">
+
+                    <span class="ec-package-number">
+
+                        COMMERCE UNIT / 03
+
+                    </span>
+
+                    <div class="ec-package-icon">✧</div>
+
+                    <h3>Premium</h3>
+
+                    <p>For advanced and scalable commerce platforms.</p>
+
+                    <div class="ec-price">
+
+                        <span>Starting from</span>
+
+                        <strong>₹39,999</strong>
+
+                    </div>
+
+                    <ul>
+
+                        <li>Advanced custom online store</li>
+
+                        <li>Premium UI/UX design</li>
+
+                        <li>Custom backend development</li>
+
+                        <li>Database integration</li>
+
+                        <li>Advanced admin dashboard</li>
+
+                        <li>Business analytics</li>
+
+                        <li>Payment gateway integration</li>
+
+                        <li>Delivery service integration</li>
+
+                        <li>Advanced inventory management</li>
+
+                        <li>3D product displays</li>
+
+                        <li>Domain registration assistance</li>
+
+                        <li>Custom domain configuration</li>
+
+                        <li>Technical SEO</li>
+
+                        <li>Performance optimization</li>
+
+                        <li>Deployment assistance</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="ec-package-button">
+
+                        Enquire Now ↗
+
+                    </a>
+
+                </article>
+
+            </div>
+
+            <p class="ec-pricing-note">
+
+                Final pricing depends on project requirements.
+                Domain, hosting, payment gateway and other
+                third-party service charges may be additional.
+
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             3D DIGITAL STOREFRONTS
+        ====================================== -->
+
+        <section class="ec-section ec-project-section"
+                 id="completed-projects">
+
+            <div class="ec-section-heading">
+
+                <span class="ec-label">
+
+                    03 / ALOE DIGITAL SHOPPING DISTRICT
+
+                </span>
+
+                <h2>Completed Projects.</h2>
+
+                <p>
+
+                    Explore our interactive digital storefront
+                    exhibition.
+
+                </p>
+
+                <small class="ec-sample-note">
+
+                    Currently displaying sample project concepts.
+                    Verified completed projects will be added here.
+
+                </small>
+
+            </div>
+
+            <div class="ec-showroom" id="ecShowroom">
+
+                <canvas id="ecProjectCanvas"
+                        aria-hidden="true"></canvas>
+
+                <div class="ec-showroom-floor"></div>
+
+                <div class="ec-showroom-ring"></div>
+
+                <div class="ec-showroom-indicator">
+
+                    <span class="ec-live-dot"></span>
+
+                    DIGITAL STOREFRONTS
+
+                </div>
+
+                <div class="ec-project-counter"
+                     id="ecProjectCounter">
+
+                    01 / 06
+
+                </div>
+
+                <div class="ec-store-stage"
+                     id="ecStoreStage">
+
+                    <!-- Project storefronts generated by JavaScript -->
+
+                </div>
+
+                <div class="ec-project-controls">
+
+                    <button id="ecProjectPrev"
+                            aria-label="Previous project">
+
+                        ←
+
+                    </button>
+
+                    <button id="ecProjectPlay"
+                            aria-label="Pause project carousel">
+
+                        Ⅱ
+
+                    </button>
+
+                    <button id="ecProjectNext"
+                            aria-label="Next project">
+
+                        →
+
+                    </button>
+
+                </div>
+
+                <p class="ec-showroom-instruction">
+
+                    Select a storefront to explore its project details.
+
+                </p>
+
+            </div>
+
+
+            <!-- PROJECT INFORMATION -->
+
+            <div class="ec-project-details"
+                 aria-live="polite">
+
+                <div class="ec-project-description">
+
+                    <span class="ec-label"
+                          id="ecProjectNumber">
+
+                        PROJECT / 001
+
+                    </span>
+
+                    <h3 id="ecProjectName">
+
+                        Fashion Store
+
+                    </h3>
+
+                    <p id="ecProjectDescription"></p>
+
+                    <div class="ec-project-technologies"
+                         id="ecProjectTechnologies">
+
+                    </div>
+
+                    <a href="#"
+                       id="ecProjectVisit"
+                       class="ec-primary-button"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       hidden>
+
+                        Visit Website ↗
+
+                    </a>
+
+                </div>
+
+                <div class="ec-project-statistics">
+
+                    <article>
+
+                        <span>CLIENT</span>
+
+                        <strong id="ecProjectClient">
+
+                            Not added
+
+                        </strong>
+
+                    </article>
+
+                    <article>
+
+                        <span>DEVELOPMENT COST</span>
+
+                        <strong id="ecProjectPrice">
+
+                            Not added
+
+                        </strong>
+
+                    </article>
+
+                    <article>
+
+                        <span>COMPLETION TIME</span>
+
+                        <strong id="ecProjectDuration">
+
+                            Not added
+
+                        </strong>
+
+                    </article>
+
+                    <article>
+
+                        <span>PROJECT STATUS</span>
+
+                        <strong id="ecProjectStatus">
+
+                            Sample concept
+
+                        </strong>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             TECHNOLOGY STACK
+        ====================================== -->
+
+        <section class="ec-section" id="technologies">
+
+            <div class="ec-section-heading">
+
+                <span class="ec-label">
+
+                    04 / COMMERCE TECHNOLOGIES
+
+                </span>
+
+                <h2>Powered by Technology.</h2>
+
+                <p>
+
+                    Technologies available for modern
+                    e-commerce development.
+
+                </p>
+
+            </div>
+
+            <div class="ec-technology-grid">
+
+                <article class="ec-technology-card">
+
+                    <div class="ec-tech-icon ec-html">5</div>
+
+                    <h3>HTML5</h3>
+
+                    <p>Website Structure</p>
+
+                </article>
+
+                <article class="ec-technology-card">
+
+                    <div class="ec-tech-icon ec-css">3</div>
+
+                    <h3>CSS3</h3>
+
+                    <p>Responsive Design</p>
+
+                </article>
+
+                <article class="ec-technology-card">
+
+                    <div class="ec-tech-icon ec-js">JS</div>
+
+                    <h3>JavaScript</h3>
+
+                    <p>Interactive Experiences</p>
+
+                </article>
+
+                <article class="ec-technology-card">
+
+                    <div class="ec-tech-icon ec-react">⚛</div>
+
+                    <h3>React</h3>
+
+                    <p>Dynamic Interfaces</p>
+
+                </article>
+
+                <article class="ec-technology-card">
+
+                    <div class="ec-tech-icon ec-node">JS</div>
+
+                    <h3>Node.js</h3>
+
+                    <p>Backend Development</p>
+
+                </article>
+
+                <article class="ec-technology-card">
+
+                    <div class="ec-tech-icon ec-mysql">SQL</div>
+
+                    <h3>MySQL</h3>
+
+                    <p>Database Management</p>
+
+                </article>
+
+                <article class="ec-technology-card">
+
+                    <div class="ec-tech-icon ec-three">3D</div>
+
+                    <h3>Three.js</h3>
+
+                    <p>Immersive Product Displays</p>
+
+                </article>
+
+                <article class="ec-technology-card">
+
+                    <div class="ec-tech-icon ec-api">API</div>
+
+                    <h3>REST API</h3>
+
+                    <p>Commerce Integrations</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             DEVELOPMENT PROCESS
+        ====================================== -->
+
+        <section class="ec-section" id="process">
+
+            <div class="ec-section-heading">
+
+                <span class="ec-label">
+
+                    05 / DEVELOPMENT WORKFLOW
+
+                </span>
+
+                <h2>From Business to Digital Store.</h2>
+
+            </div>
+
+            <div class="ec-process-grid">
+
+                <article class="ec-process-card">
+
+                    <span>01</span>
+
+                    <div>◎</div>
+
+                    <h3>Requirement Analysis</h3>
+
+                    <p>
+
+                        Understand your business, products,
+                        customers and commerce requirements.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-process-card">
+
+                    <span>02</span>
+
+                    <div>◇</div>
+
+                    <h3>UI/UX Design</h3>
+
+                    <p>
+
+                        Design a modern and intuitive
+                        digital shopping experience.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-process-card">
+
+                    <span>03</span>
+
+                    <div>&lt;/&gt;</div>
+
+                    <h3>Store Development</h3>
+
+                    <p>
+
+                        Develop the storefront, product
+                        catalogue and backend functionality.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-process-card">
+
+                    <span>04</span>
+
+                    <div>⬡</div>
+
+                    <h3>Commerce Integration</h3>
+
+                    <p>
+
+                        Integrate agreed payment, inventory
+                        and order management systems.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-process-card">
+
+                    <span>05</span>
+
+                    <div>✓</div>
+
+                    <h3>Testing and Optimization</h3>
+
+                    <p>
+
+                        Test functionality, responsiveness,
+                        checkout and performance.
+
+                    </p>
+
+                </article>
+
+                <article class="ec-process-card">
+
+                    <span>06</span>
+
+                    <div>↗</div>
+
+                    <h3>Launch and Deployment</h3>
+
+                    <p>
+
+                        Deploy your online store and provide
+                        agreed technical assistance.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FAQ SECTION
+        ====================================== -->
+
+        <section class="ec-section" id="faq">
+
+            <div class="ec-section-heading">
+
+                <span class="ec-label">
+
+                    06 / FREQUENTLY ASKED QUESTIONS
+
+                </span>
+
+                <h2>Everything You Need to Know.</h2>
+
+            </div>
+
+            <div class="ec-faq-container">
+
+                <details class="ec-faq-item">
+
+                    <summary>
+
+                        How much does an e-commerce website cost?
+
+                    </summary>
+
+                    <p>
+
+                        Proposed packages start from ₹9,999.
+                        The final price depends on features,
+                        integrations and project requirements.
+
+                    </p>
+
+                </details>
+
+                <details class="ec-faq-item">
+
+                    <summary>
+
+                        Can you integrate online payments?
+
+                    </summary>
+
+                    <p>
+
+                        Supported payment gateways can be
+                        integrated subject to provider approval,
+                        merchant account requirements and
+                        the agreed project scope.
+
+                    </p>
+
+                </details>
+
+                <details class="ec-faq-item">
+
+                    <summary>
+
+                        Can I manage my own products?
+
+                    </summary>
+
+                    <p>
+
+                        Professional and Premium packages
+                        can include an admin dashboard
+                        for managing products and orders.
+
+                    </p>
+
+                </details>
+
+                <details class="ec-faq-item">
+
+                    <summary>
+
+                        Will my online store work on mobile devices?
+
+                    </summary>
+
+                    <p>
+
+                        Responsive layouts are designed for
+                        smartphones, tablets and desktop devices.
+
+                    </p>
+
+                </details>
+
+                <details class="ec-faq-item">
+
+                    <summary>
+
+                        Can you redesign my existing online store?
+
+                    </summary>
+
+                    <p>
+
+                        Existing stores can be redesigned
+                        based on their platform, architecture
+                        and business requirements.
+
+                    </p>
+
+                </details>
+
+                <details class="ec-faq-item">
+
+                    <summary>
+
+                        Do you provide website maintenance?
+
+                    </summary>
+
+                    <p>
+
+                        Website maintenance and technical
+                        support can be arranged separately.
+
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTACT SECTION
+        ====================================== -->
+
+        <section class="ec-contact" id="contact">
+
+            <div class="ec-contact-glow"></div>
+
+            <span class="ec-label">
+
+                YOUR BUSINESS. OUR TECHNOLOGY.
+
+            </span>
+
+            <h2>
+
+                Ready to Launch
+
+                <span>Your Digital Store?</span>
+
+            </h2>
+
+            <p>
+
+                Let's build a powerful digital commerce
+                experience for your business.
+
+            </p>
+
+            <div class="ec-contact-buttons">
+
+                <a href="../index.html#contact"
+                   class="ec-primary-button">
+
+                    ☎ Book a Call
+
+                </a>
+
+                <a href="../index.html#services"
+                   class="ec-secondary-button">
+
+                    Explore Other Services
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         CENTERED FOOTER
+    ========================================== -->
+
+    <footer class="ec-footer">
+
+        <div class="ec-footer-brand">ALOE</div>
+
+        <p class="ec-footer-company">
+
+            DIGITAL SOLUTION
+
+        </p>
+
+        <p class="ec-footer-tagline">
+
+            Infinite Ideas. Limitless Possibilities.
+
+        </p>
+
+        <nav class="ec-footer-links">
+
+            <a href="../index.html">Home</a>
+
+            <a href="../index.html#services">Services</a>
+
+            <a href="../index.html#projects">Projects</a>
+
+            <a href="../index.html#team">Team</a>
+
+            <a href="../index.html#contact">Contact</a>
+
+        </nav>
+
+        <div class="ec-footer-line"></div>
+
+        <p class="ec-copyright">
+
+            © <span id="ecYear">2026</span>
+            ALOE Digital Solution. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

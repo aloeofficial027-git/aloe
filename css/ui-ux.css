@@ -1,0 +1,350 @@
+
+/* =========================================
+   ALOE DIGITAL SOLUTION
+   UI/UX CREATIVE STUDIO
+========================================= */
+
+.uiux-page {
+    background: #030c08;
+    color: #f0fff5;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+.uiux-page * {
+    box-sizing: border-box;
+}
+
+/* HERO SECTION */
+
+.uiux-page .ux-hero {
+    position: relative;
+    min-height: 90vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 90px 7%;
+    overflow: hidden;
+    isolation: isolate;
+    background: radial-gradient(
+        ellipse at 75% 50%,
+        #123d25 0%,
+        #07170e 35%,
+        #030c08 75%
+    );
+}
+
+/* PARTICLE BACKGROUND */
+
+.uiux-page .ux-hero canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* HERO CONTENT */
+
+.uiux-page .ux-hero-content {
+    position: relative;
+    flex: 1;
+    max-width: 600px;
+    z-index: 5;
+    animation: uxEntrance 1.2s ease both;
+}
+
+.uiux-page .ux-hero-content h1 {
+    font-size: clamp(55px, 6.5vw, 105px);
+    font-weight: 800;
+    line-height: 1.04;
+    letter-spacing: -4px;
+    margin: 25px 0;
+}
+
+.uiux-page .ux-hero-content h1 span {
+    display: block;
+    background: linear-gradient(
+        120deg,
+        #f0fff5,
+        #83eaa3,
+        #36a965
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.uiux-page .ux-hero-content p {
+    max-width: 550px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #a9c3b2;
+    margin-bottom: 30px;
+}
+
+/* HERO LABEL */
+
+.uiux-page .ux-label,
+.uiux-page .ux-hero-label {
+    display: inline-block;
+    padding: 10px 17px;
+    border: 1px solid rgba(131,234,163,.3);
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #83eaa3;
+    background: rgba(131,234,163,.05);
+}
+
+/* BUTTONS */
+
+.uiux-page .ux-hero-buttons,
+.uiux-page .ux-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.uiux-page .ux-hero-content .primary-btn,
+.uiux-page .ux-hero-content .secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 25px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.uiux-page .ux-hero-content a:hover {
+    transform: translateY(-4px);
+}
+
+/* CREATIVE STUDIO */
+
+.uiux-page .ux-studio,
+.uiux-page .ux-creative-studio,
+.uiux-page .ux-studio-visual {
+    position: relative;
+    flex: 1;
+    width: 50%;
+    min-height: 620px;
+    padding: 35px;
+    border: 1px solid rgba(131,234,163,.22);
+    border-radius: 28px;
+    background: linear-gradient(
+        145deg,
+        rgba(17,47,30,.85),
+        rgba(3,12,8,.95)
+    );
+    box-shadow: 0 30px 90px rgba(0,0,0,.45);
+    perspective: 1200px;
+    overflow: hidden;
+    animation: uxEntrance 1.5s ease both;
+}
+
+/* STUDIO HEADER */
+
+.uiux-page .ux-studio-header,
+.uiux-page .ux-studio-hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 20px;
+    color: #83eaa3;
+    font-size: 11px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid rgba(131,234,163,.15);
+}
+
+/* DESKTOP MOCKUP */
+
+.uiux-page .ux-desktop,
+.uiux-page .ux-desktop-frame {
+    position: relative;
+    width: 90%;
+    min-height: 280px;
+    margin: 45px auto;
+    padding: 25px;
+    border: 1px solid rgba(131,234,163,.4);
+    border-radius: 15px;
+    background: linear-gradient(
+        145deg,
+        #163c26,
+        #07170e
+    );
+    box-shadow: 0 25px 50px rgba(0,0,0,.5);
+    transform: rotateY(-10deg) rotateX(5deg);
+    animation: uxDesktopFloat 6s ease-in-out infinite;
+}
+
+.uiux-page .ux-desktop h2,
+.uiux-page .ux-desktop-frame h2 {
+    font-size: clamp(25px, 3vw, 45px);
+    line-height: 1.1;
+    margin: 20px 0;
+    color: #a4f5ba;
+}
+
+/* MOBILE MOCKUP */
+
+.uiux-page .ux-mobile,
+.uiux-page .ux-phone {
+    position: relative;
+    width: 145px;
+    min-height: 250px;
+    padding: 20px 15px;
+    border: 5px solid #294d36;
+    border-radius: 25px;
+    background: linear-gradient(
+        160deg,
+        #163c26,
+        #030c08
+    );
+    box-shadow: 0 20px 45px rgba(0,0,0,.5);
+    animation: uxPhoneFloat 5s ease-in-out infinite;
+}
+
+/* DESIGN SYSTEM CARDS */
+
+.uiux-page .ux-color-card,
+.uiux-page .ux-palette-card,
+.uiux-page .ux-typography-card,
+.uiux-page .ux-component-card {
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(131,234,163,.2);
+    background: rgba(9,27,18,.95);
+    box-shadow: 0 15px 30px rgba(0,0,0,.3);
+}
+
+.uiux-page .ux-color-palette,
+.uiux-page .ux-swatches {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.uiux-page .ux-swatches span,
+.uiux-page .ux-color-palette span {
+    display: block;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+}
+
+/* ANIMATIONS */
+
+@keyframes uxEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes uxDesktopFloat {
+    0%, 100% {
+        transform: translateY(0)
+                   rotateY(-10deg)
+                   rotateX(5deg);
+    }
+    50% {
+        transform: translateY(-12px)
+                   rotateY(-5deg)
+                   rotateX(2deg);
+    }
+}
+
+@keyframes uxPhoneFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .uiux-page .ux-hero {
+        flex-direction: column;
+        padding: 70px 6%;
+    }
+
+    .uiux-page .ux-hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .uiux-page .ux-studio,
+    .uiux-page .ux-creative-studio,
+    .uiux-page .ux-studio-visual {
+        width: 100%;
+        flex: auto;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .uiux-page .ux-hero {
+        padding: 55px 5%;
+        gap: 30px;
+    }
+
+    .uiux-page .ux-hero-content h1 {
+        font-size: 52px;
+        letter-spacing: -2px;
+    }
+
+    .uiux-page .ux-hero-content p {
+        font-size: 15px;
+    }
+
+    .uiux-page .ux-studio,
+    .uiux-page .ux-creative-studio,
+    .uiux-page .ux-studio-visual {
+        padding: 18px;
+        min-height: 500px;
+    }
+
+    .uiux-page .ux-desktop,
+    .uiux-page .ux-desktop-frame {
+        width: 100%;
+        padding: 15px;
+        transform: none;
+    }
+
+    .uiux-page .ux-hero-buttons {
+        gap: 10px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .uiux-page *,
+    .uiux-page *::before,
+    .uiux-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+

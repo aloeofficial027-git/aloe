@@ -1,0 +1,4362 @@
+
+/* =========================================
+   ALOE DIGITAL SOLUTION
+   MOBILE APP DEVELOPMENT
+   INDEPENDENT STYLESHEET
+========================================= */
+
+:root {
+
+    --ma-bg: #030c08;
+    --ma-surface: #091b12;
+    --ma-surface-light: #102d1d;
+
+    --ma-green: #83eaa3;
+    --ma-mint: #a4f5ba;
+
+    --ma-white: #f0fff5;
+    --ma-muted: #a9c3b2;
+
+    --ma-border: rgba(131, 234, 163, 0.18);
+    --ma-glow: rgba(131, 234, 163, 0.15);
+
+}
+
+
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+    scrollbar-width: none;
+
+}
+
+html::-webkit-scrollbar {
+
+    display: none;
+
+}
+
+body {
+
+    width: 100%;
+    min-height: 100vh;
+
+    background: var(--ma-bg);
+    color: var(--ma-white);
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    overflow-x: hidden;
+
+}
+
+button,
+input,
+textarea {
+
+    font: inherit;
+
+}
+
+button {
+
+    cursor: pointer;
+
+}
+
+a {
+
+    color: inherit;
+    text-decoration: none;
+
+}
+
+img {
+
+    max-width: 100%;
+    display: block;
+
+}
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+
+    outline: 2px solid var(--ma-green);
+    outline-offset: 5px;
+
+}
+
+[hidden] {
+
+    display: none !important;
+
+}
+
+::selection {
+
+    background: var(--ma-green);
+    color: var(--ma-bg);
+
+}
+
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.ma-navbar {
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    min-height: 95px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 15px 5%;
+
+    background: rgba(3, 12, 8, 0.94);
+
+    backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid var(--ma-border);
+
+}
+
+.ma-brand {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    flex-shrink: 0;
+
+}
+
+.ma-brand img {
+
+    width: 58px;
+    height: 58px;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+}
+
+.ma-brand strong {
+
+    display: block;
+
+    font-size: 28px;
+    font-weight: 800;
+
+    letter-spacing: 6px;
+
+    color: var(--ma-green);
+
+}
+
+.ma-brand span {
+
+    display: block;
+
+    font-size: 8px;
+    letter-spacing: 2px;
+
+    color: var(--ma-muted);
+
+}
+
+.ma-nav-links {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 23px;
+
+}
+
+.ma-nav-links a {
+
+    position: relative;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    color: var(--ma-muted);
+
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+
+}
+
+.ma-nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -8px;
+    left: 0;
+
+    width: 0;
+    height: 1px;
+
+    background: var(--ma-green);
+
+    transition: width 0.3s ease;
+
+}
+
+.ma-nav-links a:hover,
+.ma-nav-links a.ma-nav-active {
+
+    color: var(--ma-green);
+
+}
+
+.ma-nav-links a:hover::after,
+.ma-nav-links a.ma-nav-active::after {
+
+    width: 100%;
+
+}
+
+.ma-back-button {
+
+    padding: 12px 17px;
+
+    border: 1px solid var(--ma-border);
+    border-radius: 8px;
+
+    color: var(--ma-green);
+
+    font-size: 12px;
+
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+
+}
+
+.ma-back-button:hover {
+
+    background: var(--ma-green);
+    color: var(--ma-bg);
+
+}
+
+.ma-menu-toggle {
+
+    display: none;
+
+    width: 42px;
+    height: 42px;
+
+    background: var(--ma-surface);
+
+    border: 1px solid var(--ma-border);
+    border-radius: 8px;
+
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    gap: 5px;
+
+}
+
+.ma-menu-toggle span {
+
+    width: 20px;
+    height: 2px;
+
+    background: var(--ma-green);
+
+    transition: transform 0.3s ease;
+
+}
+
+.ma-menu-toggle.ma-menu-active span:nth-child(1) {
+
+    transform: translateY(7px) rotate(45deg);
+
+}
+
+.ma-menu-toggle.ma-menu-active span:nth-child(2) {
+
+    opacity: 0;
+
+}
+
+.ma-menu-toggle.ma-menu-active span:nth-child(3) {
+
+    transform: translateY(-7px) rotate(-45deg);
+
+}
+
+
+/* =========================================
+   COMMON LABELS AND BUTTONS
+========================================= */
+
+.ma-label {
+
+    color: var(--ma-green);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+    line-height: 1.8;
+
+}
+
+.ma-small-label {
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    color: var(--ma-green);
+
+}
+
+.ma-primary-btn,
+.ma-secondary-btn {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+
+    padding: 14px 23px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+
+}
+
+.ma-primary-btn {
+
+    color: #06170d;
+
+    background: var(--ma-green);
+
+    border: 1px solid var(--ma-green);
+
+    box-shadow: 0 0 25px rgba(131, 234, 163, 0.12);
+
+}
+
+.ma-primary-btn:hover {
+
+    background: var(--ma-mint);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 0 35px rgba(131, 234, 163, 0.3);
+
+}
+
+.ma-secondary-btn {
+
+    color: var(--ma-green);
+
+    border: 1px solid var(--ma-border);
+
+    background: rgba(131, 234, 163, 0.03);
+
+}
+
+.ma-secondary-btn:hover {
+
+    background: rgba(131, 234, 163, 0.1);
+
+    transform: translateY(-4px);
+
+}
+
+.ma-live-dot {
+
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    margin-right: 5px;
+
+    background: var(--ma-green);
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px var(--ma-green);
+
+    animation: maLivePulse 2s infinite;
+
+}
+
+@keyframes maLivePulse {
+
+    0%, 100% {
+
+        opacity: 1;
+
+    }
+
+    50% {
+
+        opacity: 0.35;
+
+    }
+
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.ma-hero {
+
+    position: relative;
+
+    min-height: calc(100vh - 95px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+
+    padding: 65px 6%;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    background:
+
+        radial-gradient(
+            ellipse at 75% 45%,
+            rgba(38, 105, 64, 0.19),
+            transparent 55%
+        ),
+
+        var(--ma-bg);
+
+}
+
+#maHeroCanvas {
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+.ma-hero-content {
+
+    width: 46%;
+
+    position: relative;
+
+    z-index: 2;
+
+    animation: maHeroReveal 1.2s ease both;
+
+}
+
+@keyframes maHeroReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(35px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+.ma-hero-content h1 {
+
+    font-size: clamp(45px, 6vw, 100px);
+
+    line-height: 1.03;
+
+    letter-spacing: -3px;
+
+    margin: 25px 0;
+
+}
+
+.ma-hero-content h1 span {
+
+    color: var(--ma-green);
+
+    background: linear-gradient(
+        135deg,
+        #effff4,
+        #83eaa3,
+        #4bbd78
+    );
+
+    background-clip: text;
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+}
+
+.ma-hero-content > p {
+
+    max-width: 530px;
+
+    font-size: 16px;
+
+    line-height: 1.9;
+
+    color: var(--ma-muted);
+
+}
+
+.ma-hero-buttons {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 32px;
+
+}
+
+.ma-platforms {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 30px;
+
+}
+
+.ma-platforms span {
+
+    padding: 8px 13px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 30px;
+
+    font-size: 11px;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   TRANSFORMATION UNIVERSE
+========================================= */
+
+.ma-transform-universe {
+
+    position: relative;
+
+    width: 52%;
+    height: 730px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 24px;
+
+    background:
+
+        radial-gradient(
+            ellipse at 50% 40%,
+            rgba(45, 118, 73, 0.25),
+            transparent 65%
+        ),
+
+        rgba(4, 16, 10, 0.75);
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    animation: maHeroReveal 1.5s ease both;
+
+}
+
+.ma-hud {
+
+    position: absolute;
+
+    top: 25px;
+    left: 25px;
+    right: 25px;
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    color: var(--ma-green);
+
+    z-index: 10;
+
+}
+
+.ma-universe-glow {
+
+    position: absolute;
+
+    top: 10%;
+    left: 10%;
+
+    width: 80%;
+    height: 65%;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(131, 234, 163, 0.12),
+        transparent 70%
+    );
+
+    filter: blur(25px);
+
+    pointer-events: none;
+
+}
+
+.ma-digital-floor {
+
+    position: absolute;
+
+    top: 45%;
+    left: -35%;
+
+    width: 170%;
+    height: 60%;
+
+    background-image:
+
+        linear-gradient(
+            rgba(131, 234, 163, 0.1) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(131, 234, 163, 0.1) 1px,
+            transparent 1px
+        );
+
+    background-size: 35px 35px;
+
+    transform: perspective(450px) rotateX(65deg);
+
+    mask-image: radial-gradient(
+        ellipse,
+        black,
+        transparent 75%
+    );
+
+    pointer-events: none;
+
+}
+
+.ma-orbit {
+
+    position: absolute;
+
+    top: 35%;
+    left: 50%;
+
+    width: 70%;
+
+    aspect-ratio: 1;
+
+    border: 1px solid rgba(131, 234, 163, 0.15);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+}
+
+.ma-orbit-one {
+
+    transform:
+        translate(-50%, -50%)
+        rotateX(65deg)
+        rotateZ(-20deg);
+
+    animation: maOrbitOne 15s linear infinite;
+
+}
+
+.ma-orbit-two {
+
+    width: 90%;
+
+    transform:
+        translate(-50%, -50%)
+        rotateX(55deg)
+        rotateZ(35deg);
+
+    animation: maOrbitTwo 20s linear infinite;
+
+}
+
+.ma-orbit-three {
+
+    width: 105%;
+
+    border-style: dashed;
+
+    opacity: 0.5;
+
+    transform:
+        translate(-50%, -50%)
+        rotateX(70deg);
+
+}
+
+@keyframes maOrbitOne {
+
+    from {
+
+        transform:
+            translate(-50%, -50%)
+            rotateX(65deg)
+            rotateZ(0deg);
+
+    }
+
+    to {
+
+        transform:
+            translate(-50%, -50%)
+            rotateX(65deg)
+            rotateZ(360deg);
+
+    }
+
+}
+
+@keyframes maOrbitTwo {
+
+    from {
+
+        transform:
+            translate(-50%, -50%)
+            rotateX(55deg)
+            rotateZ(360deg);
+
+    }
+
+    to {
+
+        transform:
+            translate(-50%, -50%)
+            rotateX(55deg)
+            rotateZ(0deg);
+
+    }
+
+}
+
+
+/* =========================================
+   SMARTPHONE TRANSFORMATION SCENE
+========================================= */
+
+.ma-transform-scene {
+
+    position: absolute;
+
+    top: 55px;
+    left: 0;
+
+    width: 100%;
+    height: 465px;
+
+    perspective: 1100px;
+
+    transform-style: preserve-3d;
+
+}
+
+.ma-phone-position {
+
+    position: absolute;
+
+    top: 48%;
+    left: 50%;
+
+    width: 190px;
+    height: 365px;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 3;
+
+    pointer-events: none;
+
+}
+
+.ma-main-phone {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 8px;
+
+    border: 3px solid #6fbb88;
+
+    border-radius: 34px;
+
+    background: linear-gradient(
+        135deg,
+        #41634c,
+        #0b1c12,
+        #244c33
+    );
+
+    box-shadow:
+
+        12px 9px 0 #183e28,
+
+        16px 13px 0 #0c2215,
+
+        0 0 55px rgba(131, 234, 163, 0.2);
+
+    transform: rotateY(-25deg) rotateZ(-10deg);
+
+    transition:
+
+        transform 1.3s cubic-bezier(.2, .8, .2, 1),
+
+        opacity 1s ease,
+
+        box-shadow 1s ease;
+
+    animation: maPhoneFloat 5s ease-in-out infinite;
+
+}
+
+@keyframes maPhoneFloat {
+
+    0%, 100% {
+
+        translate: 0 0;
+
+    }
+
+    50% {
+
+        translate: 0 -13px;
+
+    }
+
+}
+
+.ma-phone-screen {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 14px 12px;
+
+    border-radius: 24px;
+
+    background:
+
+        radial-gradient(
+            ellipse at 20% 10%,
+            #2a6643,
+            transparent 65%
+        ),
+
+        #091c11;
+
+    overflow: hidden;
+
+    transition: opacity 1s ease;
+
+}
+
+.ma-phone-notch {
+
+    position: absolute;
+
+    top: 7px;
+    left: 50%;
+
+    width: 50px;
+    height: 12px;
+
+    transform: translateX(-50%);
+
+    background: #020805;
+
+    border-radius: 20px;
+
+}
+
+.ma-phone-status {
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 8px;
+
+    margin-bottom: 30px;
+
+}
+
+.ma-phone-brand {
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    color: var(--ma-green);
+
+}
+
+.ma-phone-screen h2 {
+
+    font-size: 29px;
+
+    line-height: 1.05;
+
+    margin: 12px 0;
+
+}
+
+.ma-phone-screen > p {
+
+    font-size: 10px;
+
+    color: var(--ma-muted);
+
+}
+
+.ma-phone-app-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 7px;
+
+    margin-top: 22px;
+
+}
+
+.ma-phone-app-grid > div {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 5px;
+
+}
+
+.ma-phone-app-grid span {
+
+    width: 37px;
+    height: 37px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(131, 234, 163, 0.13);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 10px;
+
+    color: var(--ma-green);
+
+    font-size: 21px;
+
+}
+
+.ma-phone-app-grid small {
+
+    font-size: 7px;
+
+    color: var(--ma-muted);
+
+}
+
+.ma-phone-bottom {
+
+    position: absolute;
+
+    bottom: 12px;
+    left: 10px;
+    right: 10px;
+
+    display: flex;
+    justify-content: space-around;
+
+    padding: 9px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 12px;
+
+    background: rgba(131, 234, 163, 0.07);
+
+    color: var(--ma-green);
+
+}
+
+
+/* =========================================
+   FLOATING APP COMPONENTS
+========================================= */
+
+.ma-component {
+
+    position: absolute;
+
+    top: 48%;
+    left: 50%;
+
+    width: 110px;
+    height: 100px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(43, 103, 64, 0.95),
+        rgba(6, 22, 12, 0.96)
+    );
+
+    border: 1px solid rgba(131, 234, 163, 0.5);
+
+    border-radius: 16px;
+
+    box-shadow: 0 0 30px rgba(131, 234, 163, 0.15);
+
+    color: var(--ma-green);
+
+    transform:
+        translate(-50%, -50%)
+        scale(0.2);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    visibility: hidden;
+
+    z-index: 5;
+
+    transition:
+
+        transform 1.3s cubic-bezier(.2, .8, .2, 1),
+
+        opacity 0.8s ease,
+
+        visibility 0.8s,
+
+        border-color 0.3s ease,
+
+        box-shadow 0.3s ease;
+
+}
+
+.ma-component > span {
+
+    font-size: 30px;
+
+    text-shadow: 0 0 20px var(--ma-green);
+
+}
+
+.ma-component strong {
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+}
+
+.ma-component small {
+
+    font-size: 7px;
+
+    letter-spacing: 0.8px;
+
+    color: var(--ma-muted);
+
+}
+
+.ma-component-one {
+
+    --ma-x: -145px;
+    --ma-y: -150px;
+    --ma-rotation: -12deg;
+
+}
+
+.ma-component-two {
+
+    --ma-x: 145px;
+    --ma-y: -150px;
+    --ma-rotation: 12deg;
+
+}
+
+.ma-component-three {
+
+    --ma-x: -175px;
+    --ma-y: 0px;
+    --ma-rotation: -8deg;
+
+}
+
+.ma-component-four {
+
+    --ma-x: 175px;
+    --ma-y: 0px;
+    --ma-rotation: 8deg;
+
+}
+
+.ma-component-five {
+
+    --ma-x: -145px;
+    --ma-y: 150px;
+    --ma-rotation: 10deg;
+
+}
+
+.ma-component-six {
+
+    --ma-x: 145px;
+    --ma-y: 150px;
+    --ma-rotation: -10deg;
+
+}
+
+
+/* EXPANDED TRANSFORMATION STATE */
+
+.ma-transform-universe.ma-transformed .ma-component {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+
+    transform:
+
+        translate(
+            calc(-50% + var(--ma-x)),
+            calc(-50% + var(--ma-y))
+        )
+
+        rotate(var(--ma-rotation))
+
+        scale(1);
+
+}
+
+.ma-transform-universe.ma-transformed .ma-main-phone {
+
+    transform:
+
+        rotateY(35deg)
+
+        rotateZ(0deg)
+
+        scale(0.75);
+
+    opacity: 0.4;
+
+    box-shadow: 0 0 75px rgba(131, 234, 163, 0.35);
+
+}
+
+.ma-transform-universe.ma-transformed .ma-phone-screen {
+
+    opacity: 0.2;
+
+}
+
+.ma-transform-universe.ma-transformed .ma-component:hover,
+
+.ma-transform-universe.ma-transformed .ma-component.ma-component-active {
+
+    border-color: var(--ma-mint);
+
+    box-shadow:
+
+        0 0 30px rgba(131, 234, 163, 0.4),
+
+        inset 0 0 25px rgba(131, 234, 163, 0.1);
+
+    transform:
+
+        translate(
+            calc(-50% + var(--ma-x)),
+            calc(-50% + var(--ma-y))
+        )
+
+        rotate(0deg)
+
+        scale(1.08);
+
+}
+
+.ma-energy-core {
+
+    position: absolute;
+
+    top: 48%;
+    left: 50%;
+
+    width: 80px;
+    height: 80px;
+
+    transform: translate(-50%, -50%);
+
+    background: radial-gradient(
+        circle,
+        #f0fff5,
+        #83eaa3 20%,
+        rgba(131, 234, 163, 0.2) 45%,
+        transparent 70%
+    );
+
+    border-radius: 50%;
+
+    opacity: 0;
+
+    transition: opacity 1s ease;
+
+    pointer-events: none;
+
+    z-index: 4;
+
+}
+
+.ma-transformed .ma-energy-core {
+
+    opacity: 0.85;
+
+    animation: maEnergyPulse 2s ease-in-out infinite;
+
+}
+
+@keyframes maEnergyPulse {
+
+    0%, 100% {
+
+        scale: 1;
+
+    }
+
+    50% {
+
+        scale: 1.4;
+
+    }
+
+}
+
+
+/* =========================================
+   TRANSFORMATION CONTROLS
+========================================= */
+
+.ma-transform-controls {
+
+    position: absolute;
+
+    bottom: 155px;
+    left: 15px;
+    right: 15px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    z-index: 10;
+
+}
+
+.ma-transform-controls button {
+
+    padding: 11px 15px;
+
+    background: var(--ma-surface);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 7px;
+
+    font-size: 11px;
+
+    color: var(--ma-green);
+
+    transition: 0.3s ease;
+
+}
+
+.ma-transform-controls button:hover,
+
+.ma-transform-controls button.ma-control-active {
+
+    background: var(--ma-green);
+
+    color: var(--ma-bg);
+
+}
+
+.ma-transform-info {
+
+    position: absolute;
+
+    bottom: 18px;
+    left: 18px;
+    right: 18px;
+
+    min-height: 120px;
+
+    padding: 18px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 12px;
+
+    background: rgba(5, 20, 11, 0.95);
+
+    z-index: 10;
+
+}
+
+.ma-transform-info h3 {
+
+    font-size: 18px;
+
+    margin: 9px 0;
+
+}
+
+.ma-transform-info p {
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   COMPANY STATISTICS
+========================================= */
+
+.ma-statistics {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    padding: 40px 6%;
+
+    background: var(--ma-surface);
+
+    border-top: 1px solid var(--ma-border);
+    border-bottom: 1px solid var(--ma-border);
+
+}
+
+.ma-stat-card {
+
+    text-align: center;
+
+    padding: 25px 15px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 12px;
+
+    background: rgba(131, 234, 163, 0.025);
+
+}
+
+.ma-stat-card h2 {
+
+    font-size: 42px;
+
+    color: var(--ma-green);
+
+    margin-bottom: 10px;
+
+}
+
+.ma-stat-card p {
+
+    font-size: 13px;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   COMMON SECTION DESIGN
+========================================= */
+
+.ma-section {
+
+    position: relative;
+
+    padding: 100px 7%;
+
+}
+
+.ma-section > h2,
+
+.ma-gallery-heading h2 {
+
+    font-size: clamp(34px, 5vw, 65px);
+
+    line-height: 1.15;
+
+    letter-spacing: -1.5px;
+
+    margin: 18px 0;
+
+}
+
+.ma-section > h2 span,
+
+.ma-gallery-heading h2 span {
+
+    color: var(--ma-green);
+
+}
+
+.ma-section-description {
+
+    max-width: 700px;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    color: var(--ma-muted);
+
+    margin-bottom: 45px;
+
+}
+
+
+/* =========================================
+   DEVELOPMENT CAPABILITIES
+========================================= */
+
+.ma-features-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+.ma-feature-card {
+
+    position: relative;
+
+    padding: 30px 24px;
+
+    background: linear-gradient(
+        145deg,
+        var(--ma-surface-light),
+        var(--ma-surface)
+    );
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition: 0.35s ease;
+
+}
+
+.ma-feature-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--ma-green);
+
+    box-shadow: 0 0 35px var(--ma-glow);
+
+}
+
+.ma-feature-icon {
+
+    width: 55px;
+    height: 55px;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 27px;
+
+    color: var(--ma-green);
+
+    background: rgba(131, 234, 163, 0.08);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 12px;
+
+    margin-bottom: 22px;
+
+}
+
+.ma-feature-card h3 {
+
+    font-size: 18px;
+
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+
+}
+
+.ma-feature-card p {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   18 BUSINESS APPLICATION SOLUTIONS
+========================================= */
+
+.ma-solutions-section {
+
+    background:
+
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(131, 234, 163, 0.06),
+            transparent 65%
+        ),
+
+        #05110b;
+
+    border-top: 1px solid var(--ma-border);
+
+    border-bottom: 1px solid var(--ma-border);
+
+}
+
+.ma-solutions-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+
+}
+
+.ma-solution-card {
+
+    position: relative;
+
+    min-height: 225px;
+
+    padding: 28px;
+
+    background: var(--ma-surface);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition: 0.35s ease;
+
+}
+
+.ma-solution-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--ma-green),
+        transparent
+    );
+
+    opacity: 0;
+
+    transition: opacity 0.35s ease;
+
+}
+
+.ma-solution-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: var(--ma-green);
+
+    background: #10291b;
+
+    box-shadow: 0 0 30px var(--ma-glow);
+
+}
+
+.ma-solution-card:hover::before {
+
+    opacity: 1;
+
+}
+
+.ma-solution-number {
+
+    position: absolute;
+
+    top: 20px;
+    right: 22px;
+
+    font-size: 32px;
+    font-weight: 800;
+
+    color: rgba(131, 234, 163, 0.15);
+
+}
+
+.ma-solution-icon {
+
+    width: 50px;
+    height: 50px;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 25px;
+
+    color: var(--ma-green);
+
+    background: rgba(131, 234, 163, 0.07);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+}
+
+.ma-solution-card h3 {
+
+    font-size: 18px;
+
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+
+}
+
+.ma-solution-card p {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   PRICING PACKAGES
+========================================= */
+
+.ma-pricing-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 25px;
+
+}
+
+.ma-pricing-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 35px 28px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 18px;
+
+    background: linear-gradient(
+        155deg,
+        var(--ma-surface-light),
+        var(--ma-surface)
+    );
+
+    transition:
+
+        border-color 0.3s ease,
+
+        box-shadow 0.3s ease,
+
+        transform 0.2s ease;
+
+}
+
+.ma-pricing-card:hover {
+
+    border-color: var(--ma-green);
+
+    box-shadow: 0 0 35px var(--ma-glow);
+
+}
+
+.ma-pricing-card.ma-featured {
+
+    border-color: var(--ma-green);
+
+    box-shadow: 0 0 35px rgba(131, 234, 163, 0.08);
+
+}
+
+.ma-popular-tag {
+
+    position: absolute;
+
+    top: -12px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: var(--ma-green);
+
+    color: var(--ma-bg);
+
+    border-radius: 30px;
+
+    padding: 7px 15px;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+
+}
+
+.ma-package-tag {
+
+    font-size: 10px;
+
+    color: var(--ma-green);
+
+    letter-spacing: 2px;
+
+    margin-bottom: 22px;
+
+}
+
+.ma-pricing-icon {
+
+    width: 60px;
+    height: 60px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(131, 234, 163, 0.08);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 15px;
+
+    color: var(--ma-green);
+
+    font-size: 30px;
+
+    margin-bottom: 20px;
+
+}
+
+.ma-pricing-card > h3 {
+
+    font-size: 27px;
+
+    margin-bottom: 12px;
+
+}
+
+.ma-pricing-card > p {
+
+    color: var(--ma-muted);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    min-height: 45px;
+
+}
+
+.ma-package-price {
+
+    margin: 28px 0;
+
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid var(--ma-border);
+
+}
+
+.ma-package-price span {
+
+    font-size: 12px;
+
+    color: var(--ma-muted);
+
+}
+
+.ma-package-price h2 {
+
+    font-size: clamp(30px, 3.5vw, 47px);
+
+    color: var(--ma-green);
+
+    margin-top: 10px;
+
+}
+
+.ma-package-features {
+
+    list-style: none;
+
+    flex: 1;
+
+}
+
+.ma-package-features li {
+
+    position: relative;
+
+    padding-left: 23px;
+
+    margin-bottom: 15px;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    color: var(--ma-muted);
+
+}
+
+.ma-package-features li::before {
+
+    content: "✓";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    color: var(--ma-green);
+
+    font-weight: 700;
+
+}
+
+.ma-package-button {
+
+    display: block;
+
+    text-align: center;
+
+    padding: 15px 20px;
+
+    margin-top: 28px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 8px;
+
+    color: var(--ma-green);
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: 0.3s ease;
+
+}
+
+.ma-package-button:hover,
+
+.ma-featured .ma-package-button {
+
+    background: var(--ma-green);
+
+    color: var(--ma-bg);
+
+}
+
+.ma-featured .ma-package-button:hover {
+
+    background: var(--ma-mint);
+
+}
+
+.ma-pricing-note {
+
+    max-width: 900px;
+
+    margin: 28px auto 0;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   3D PHONE CAROUSEL SHOWROOM
+========================================= */
+
+.ma-gallery-section {
+
+    padding: 100px 6%;
+
+    background: #05110b;
+
+    border-top: 1px solid var(--ma-border);
+
+    border-bottom: 1px solid var(--ma-border);
+
+}
+
+.ma-gallery-heading {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+}
+
+.ma-gallery-heading p {
+
+    color: var(--ma-muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+.ma-gallery-heading .ma-sample-note {
+
+    font-size: 11px;
+
+    margin-top: 8px;
+
+}
+
+.ma-gallery-universe {
+
+    position: relative;
+
+    height: 650px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    background: radial-gradient(
+        ellipse at 50% 40%,
+        #173e28,
+        #06150d 50%,
+        #030c08 80%
+    );
+
+}
+
+#maGalleryCanvas {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+
+    z-index: -1;
+
+}
+
+.ma-gallery-glow {
+
+    position: absolute;
+
+    top: 15%;
+    left: 20%;
+
+    width: 60%;
+    height: 60%;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(131, 234, 163, 0.12),
+        transparent 70%
+    );
+
+    filter: blur(30px);
+
+    pointer-events: none;
+
+}
+
+.ma-gallery-floor {
+
+    position: absolute;
+
+    bottom: 70px;
+    left: 10%;
+
+    width: 80%;
+    height: 230px;
+
+    border-radius: 50%;
+
+    transform: rotateX(55deg);
+
+    background: repeating-radial-gradient(
+
+        ellipse,
+
+        rgba(131, 234, 163, 0.12) 0px,
+
+        rgba(131, 234, 163, 0.12) 1px,
+
+        transparent 2px,
+
+        transparent 30px
+
+    );
+
+    border: 1px solid var(--ma-border);
+
+    box-shadow:
+
+        0 0 40px var(--ma-glow),
+
+        inset 0 0 50px var(--ma-glow);
+
+    pointer-events: none;
+
+}
+
+.ma-gallery-ring {
+
+    position: absolute;
+
+    top: 65%;
+    left: 50%;
+
+    width: 400px;
+
+    aspect-ratio: 1;
+
+    border: 1px solid rgba(131, 234, 163, 0.18);
+
+    border-radius: 50%;
+
+    transform:
+
+        translate(-50%, -50%)
+
+        rotateX(70deg);
+
+    pointer-events: none;
+
+}
+
+.ma-gallery-ring-two {
+
+    width: 600px;
+
+    border-style: dashed;
+
+}
+
+.ma-gallery-ring-three {
+
+    width: 800px;
+
+    opacity: 0.5;
+
+}
+
+.ma-gallery-indicator {
+
+    position: absolute;
+
+    top: 25px;
+    left: 25px;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--ma-green);
+
+    z-index: 10;
+
+}
+
+.ma-gallery-counter {
+
+    position: absolute;
+
+    top: 25px;
+    right: 25px;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    color: var(--ma-green);
+
+    z-index: 10;
+
+}
+
+
+/* =========================================
+   CAROUSEL PERSPECTIVE
+========================================= */
+
+.ma-gallery-perspective {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    perspective: 1500px;
+
+    perspective-origin: 50% 43%;
+
+    pointer-events: none;
+
+}
+
+.ma-phone-carousel {
+
+    position: relative;
+
+    width: 150px;
+    height: 300px;
+
+    transform-style: preserve-3d;
+
+    margin-bottom: 60px;
+
+    will-change: transform;
+
+}
+
+
+/* =========================================
+   INDIVIDUAL CAROUSEL SMARTPHONES
+========================================= */
+
+.ma-gallery-phone {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 6px;
+
+    background: linear-gradient(
+        145deg,
+        #4b7759,
+        #07190e
+    );
+
+    border: 2px solid #6fbf87;
+
+    border-radius: 25px;
+
+    box-shadow:
+
+        6px 4px 0 #173c25,
+
+        0 0 25px rgba(131, 234, 163, 0.12);
+
+    color: var(--ma-white);
+
+    text-align: left;
+
+    backface-visibility: hidden;
+
+    pointer-events: auto;
+
+    transition:
+
+        border-color 0.3s ease,
+
+        box-shadow 0.3s ease;
+
+}
+
+.ma-gallery-phone.ma-phone-active {
+
+    border-color: var(--ma-mint);
+
+    box-shadow:
+
+        6px 4px 0 #214c30,
+
+        0 0 45px rgba(131, 234, 163, 0.35);
+
+}
+
+.ma-gallery-phone-screen {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 14px 10px;
+
+    border-radius: 18px;
+
+    background: linear-gradient(
+        155deg,
+        var(--ma-app-accent, #245c3b),
+        #081a10 75%
+    );
+
+    overflow: hidden;
+
+}
+
+.ma-gallery-phone-notch {
+
+    width: 42px;
+    height: 8px;
+
+    margin: -6px auto 15px;
+
+    background: #020805;
+
+    border-radius: 15px;
+
+}
+
+.ma-mock-brand {
+
+    font-size: 7px;
+
+    letter-spacing: 1px;
+
+    color: #e0f9e9;
+
+}
+
+.ma-mock-title {
+
+    font-size: 20px;
+
+    line-height: 1.2;
+
+    margin: 12px 0;
+
+    font-weight: 700;
+
+}
+
+.ma-mock-icon {
+
+    display: grid;
+    place-items: center;
+
+    height: 75px;
+
+    font-size: 38px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    border-radius: 12px;
+
+}
+
+.ma-mock-lines {
+
+    display: grid;
+
+    gap: 8px;
+
+    margin: 15px 0;
+
+}
+
+.ma-mock-lines span {
+
+    display: block;
+
+    width: 100%;
+    height: 5px;
+
+    border-radius: 5px;
+
+    background: rgba(255, 255, 255, 0.18);
+
+}
+
+.ma-mock-lines span:nth-child(2) {
+
+    width: 70%;
+
+}
+
+.ma-mock-lines span:nth-child(3) {
+
+    width: 85%;
+
+}
+
+.ma-mock-button {
+
+    padding: 9px;
+
+    background: var(--ma-green);
+
+    color: var(--ma-bg);
+
+    font-size: 9px;
+
+    text-align: center;
+
+    border-radius: 6px;
+
+    font-weight: 700;
+
+}
+
+.ma-mock-footer {
+
+    display: flex;
+    justify-content: space-around;
+
+    margin-top: 14px;
+
+    font-size: 13px;
+
+    color: var(--ma-green);
+
+}
+
+.ma-project-image {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+}
+
+
+/* =========================================
+   CAROUSEL CONTROLS
+========================================= */
+
+.ma-gallery-controls {
+
+    position: absolute;
+
+    bottom: 60px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    z-index: 20;
+
+}
+
+.ma-gallery-controls button {
+
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(12, 38, 23, 0.95);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 50%;
+
+    color: var(--ma-green);
+
+    font-size: 20px;
+
+    transition: 0.3s ease;
+
+}
+
+.ma-gallery-controls button:hover {
+
+    background: var(--ma-green);
+
+    color: var(--ma-bg);
+
+    box-shadow: 0 0 25px var(--ma-glow);
+
+}
+
+.ma-gallery-instruction {
+
+    position: absolute;
+
+    bottom: 23px;
+    left: 0;
+
+    width: 100%;
+
+    padding: 0 15px;
+
+    text-align: center;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   SELECTED PROJECT DETAILS
+========================================= */
+
+.ma-project-details {
+
+    display: grid;
+
+    grid-template-columns: 1.2fr 1fr;
+
+    gap: 25px;
+
+    margin-top: 25px;
+
+}
+
+.ma-project-description {
+
+    padding: 30px;
+
+    background: var(--ma-surface);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 15px;
+
+}
+
+.ma-project-description h3 {
+
+    font-size: 30px;
+
+    line-height: 1.2;
+
+    margin: 15px 0;
+
+}
+
+.ma-project-description p {
+
+    color: var(--ma-muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+.ma-project-technologies {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 22px;
+
+}
+
+.ma-project-technologies span {
+
+    padding: 8px 12px;
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 6px;
+
+    background: rgba(131, 234, 163, 0.04);
+
+    color: var(--ma-green);
+
+    font-size: 11px;
+
+}
+
+.ma-project-visit {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: var(--ma-green);
+
+    font-size: 13px;
+
+}
+
+.ma-project-visit:hover {
+
+    text-decoration: underline;
+
+}
+
+.ma-project-statistics {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+}
+
+.ma-project-stat {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 22px;
+
+    background: var(--ma-surface);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 12px;
+
+}
+
+.ma-project-stat span {
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    color: var(--ma-muted);
+
+    margin-bottom: 12px;
+
+}
+
+.ma-project-stat strong {
+
+    color: var(--ma-green);
+
+    font-size: 17px;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* =========================================
+   TECHNOLOGY STACK
+========================================= */
+
+.ma-technology-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+.ma-technology-card {
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    background: var(--ma-surface);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 15px;
+
+    transition: 0.3s ease;
+
+}
+
+.ma-technology-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: var(--ma-green);
+
+}
+
+.ma-tech-icon {
+
+    display: grid;
+    place-items: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 15px;
+
+    font-size: 27px;
+
+    font-weight: 800;
+
+}
+
+.ma-flutter-icon {
+
+    background: rgba(66, 165, 245, 0.12);
+
+    color: #42a5f5;
+
+}
+
+.ma-react-icon {
+
+    background: rgba(97, 218, 251, 0.12);
+
+    color: #61dafb;
+
+}
+
+.ma-kotlin-icon {
+
+    background: rgba(127, 82, 255, 0.12);
+
+    color: #b197fc;
+
+}
+
+.ma-swift-icon {
+
+    background: rgba(250, 115, 67, 0.12);
+
+    color: #fa7343;
+
+}
+
+.ma-dart-icon {
+
+    background: rgba(0, 180, 216, 0.12);
+
+    color: #00b4d8;
+
+}
+
+.ma-node-icon {
+
+    background: rgba(131, 234, 163, 0.12);
+
+    color: #83eaa3;
+
+}
+
+.ma-mysql-icon {
+
+    background: rgba(242, 167, 68, 0.12);
+
+    color: #f2a744;
+
+    font-size: 20px;
+
+}
+
+.ma-api-icon {
+
+    background: rgba(131, 234, 163, 0.12);
+
+    color: var(--ma-green);
+
+    font-size: 20px;
+
+}
+
+.ma-technology-card h3 {
+
+    font-size: 18px;
+
+    margin-bottom: 10px;
+
+}
+
+.ma-technology-card p {
+
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   DEVELOPMENT PROCESS
+========================================= */
+
+.ma-process-section {
+
+    background: #05110b;
+
+    border-top: 1px solid var(--ma-border);
+
+}
+
+.ma-process-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+
+}
+
+.ma-process-card {
+
+    position: relative;
+
+    padding: 32px 26px;
+
+    background: var(--ma-surface);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition: 0.3s ease;
+
+}
+
+.ma-process-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: var(--ma-green);
+
+}
+
+.ma-process-number {
+
+    position: absolute;
+
+    top: 20px;
+    right: 25px;
+
+    font-size: 48px;
+
+    font-weight: 800;
+
+    color: rgba(131, 234, 163, 0.12);
+
+}
+
+.ma-process-icon {
+
+    font-size: 35px;
+
+    color: var(--ma-green);
+
+    margin-bottom: 22px;
+
+}
+
+.ma-process-card h3 {
+
+    font-size: 18px;
+
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+
+}
+
+.ma-process-card p {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: var(--ma-muted);
+
+}
+
+
+/* =========================================
+   FAQ SECTION
+========================================= */
+
+.ma-faq-container {
+
+    max-width: 1000px;
+
+    margin: 40px auto 0;
+
+    display: grid;
+
+    gap: 15px;
+
+}
+
+.ma-faq-item {
+
+    background: var(--ma-surface);
+
+    border: 1px solid var(--ma-border);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+}
+
+.ma-faq-item summary {
+
+    position: relative;
+
+    padding: 23px 55px 23px 25px;
+
+    list-style: none;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+.ma-faq-item summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+.ma-faq-item summary::after {
+
+    content: "+";
+
+    position: absolute;
+
+    right: 25px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 24px;
+
+    color: var(--ma-green);
+
+}
+
+.ma-faq-item[open] {
+
+    border-color: rgba(131, 234, 163, 0.4);
+
+}
+
+.ma-faq-item[open] summary::after {
+
+    content: "−";
+
+}
+
+.ma-faq-item p {
+
+    padding: 0 25px 25px;
+
+    color: var(--ma-muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   CONTACT CTA
+========================================= */
+
+.ma-cta {
+
+    position: relative;
+
+    padding: 110px 6%;
+
+    text-align: center;
+
+    background: #07180e;
+
+    border-top: 1px solid var(--ma-border);
+
+    border-bottom: 1px solid var(--ma-border);
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+}
+
+.ma-cta-glow {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: radial-gradient(
+        ellipse at 50% 100%,
+        rgba(131, 234, 163, 0.12),
+        transparent 65%
+    );
+
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+.ma-cta h2 {
+
+    font-size: clamp(40px, 6vw, 80px);
+
+    line-height: 1.1;
+
+    margin: 25px 0;
+
+}
+
+.ma-cta h2 span {
+
+    color: var(--ma-green);
+
+}
+
+.ma-cta p {
+
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    color: var(--ma-muted);
+
+}
+
+.ma-cta-buttons {
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 30px;
+
+}
+
+
+/* =========================================
+   CENTERED FOOTER
+   NO EXCESSIVE LETTER SPACING
+========================================= */
+
+.ma-footer {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+
+    padding: 45px 20px 25px;
+
+    background: var(--ma-bg);
+
+    text-align: center;
+
+}
+
+.ma-footer-brand {
+
+    position: static;
+
+    width: 100%;
+
+    font-size: 65px;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: 10px;
+
+    color: var(--ma-green);
+
+    text-align: center;
+
+    margin: 0 0 8px;
+
+}
+
+.ma-footer-company {
+
+    width: 100%;
+
+    font-size: 13px;
+
+    letter-spacing: 5px;
+
+    color: var(--ma-muted);
+
+    text-align: center;
+
+    margin: 0 0 12px;
+
+}
+
+.ma-footer-tagline {
+
+    width: 100%;
+
+    font-size: 15px;
+
+    letter-spacing: 1px;
+
+    line-height: 1.6;
+
+    color: var(--ma-muted);
+
+    text-align: center;
+
+    margin: 0;
+
+}
+
+.ma-footer-links {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    width: 100%;
+
+    gap: 25px;
+
+    margin-top: 30px;
+
+}
+
+.ma-footer-links a {
+
+    font-size: 13px;
+
+    letter-spacing: 0;
+
+    color: var(--ma-muted);
+
+    transition: color 0.3s ease;
+
+}
+
+.ma-footer-links a:hover {
+
+    color: var(--ma-green);
+
+}
+
+.ma-footer-line {
+
+    width: 85%;
+
+    height: 1px;
+
+    background: var(--ma-border);
+
+    margin: 25px auto 20px;
+
+}
+
+.ma-footer-copyright {
+
+    width: 100%;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    letter-spacing: 0;
+
+    color: var(--ma-muted);
+
+    text-align: center;
+
+}
+
+
+/* =========================================
+   SCROLL REVEAL ANIMATIONS
+========================================= */
+
+.ma-reveal-pending {
+
+    opacity: 0;
+
+    transform: translateY(25px);
+
+}
+
+.ma-reveal-visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+    transition:
+
+        opacity 0.7s ease,
+
+        transform 0.7s ease;
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - LARGE TABLETS
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .ma-navbar {
+
+        gap: 15px;
+
+        padding: 15px 3%;
+
+    }
+
+    .ma-nav-links {
+
+        gap: 15px;
+
+    }
+
+    .ma-nav-links a {
+
+        font-size: 12px;
+
+    }
+
+    .ma-hero {
+
+        padding: 55px 4%;
+
+    }
+
+    .ma-hero-content {
+
+        width: 43%;
+
+    }
+
+    .ma-transform-universe {
+
+        width: 55%;
+
+    }
+
+    .ma-component {
+
+        width: 90px;
+        height: 85px;
+
+    }
+
+    .ma-component-one,
+    .ma-component-five {
+
+        --ma-x: -125px;
+
+    }
+
+    .ma-component-two,
+    .ma-component-six {
+
+        --ma-x: 125px;
+
+    }
+
+    .ma-component-three {
+
+        --ma-x: -145px;
+
+    }
+
+    .ma-component-four {
+
+        --ma-x: 145px;
+
+    }
+
+    .ma-features-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE NAVIGATION
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .ma-menu-toggle {
+
+        display: flex;
+
+        margin-left: auto;
+
+    }
+
+    .ma-nav-links {
+
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        display: none;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 20px;
+
+        background: #07180e;
+
+        border-bottom: 1px solid var(--ma-border);
+
+    }
+
+    .ma-nav-links.ma-menu-open {
+
+        display: flex;
+
+    }
+
+    .ma-nav-links a {
+
+        padding: 12px;
+
+        border-radius: 7px;
+
+        font-size: 14px;
+
+    }
+
+    .ma-nav-links a:hover {
+
+        background: var(--ma-surface-light);
+
+    }
+
+    .ma-nav-links a::after {
+
+        display: none;
+
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .ma-hero {
+
+        flex-direction: column;
+
+        gap: 40px;
+
+        padding: 60px 6%;
+
+    }
+
+    .ma-hero-content {
+
+        width: 100%;
+
+    }
+
+    .ma-hero-content h1 {
+
+        font-size: clamp(50px, 9vw, 80px);
+
+    }
+
+    .ma-transform-universe {
+
+        width: 100%;
+
+        max-width: 650px;
+
+        height: 710px;
+
+    }
+
+    .ma-component {
+
+        width: 105px;
+        height: 95px;
+
+    }
+
+    .ma-component-one,
+    .ma-component-five {
+
+        --ma-x: -145px;
+
+    }
+
+    .ma-component-two,
+    .ma-component-six {
+
+        --ma-x: 145px;
+
+    }
+
+    .ma-component-three {
+
+        --ma-x: -175px;
+
+    }
+
+    .ma-component-four {
+
+        --ma-x: 175px;
+
+    }
+
+    .ma-statistics {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .ma-solutions-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .ma-pricing-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+    }
+
+    .ma-pricing-card {
+
+        width: 100%;
+
+        max-width: 650px;
+
+        margin: 0 auto;
+
+    }
+
+    .ma-gallery-universe {
+
+        height: 570px;
+
+    }
+
+    .ma-phone-carousel {
+
+        width: 130px;
+        height: 270px;
+
+    }
+
+    .ma-project-details {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .ma-technology-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .ma-process-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - MOBILE PHONES
+========================================= */
+
+@media (max-width: 600px) {
+
+    html {
+
+        scroll-padding-top: 85px;
+
+    }
+
+    .ma-navbar {
+
+        min-height: 75px;
+
+        gap: 8px;
+
+        padding: 12px 4%;
+
+    }
+
+    .ma-brand {
+
+        gap: 7px;
+
+    }
+
+    .ma-brand img {
+
+        width: 42px;
+        height: 42px;
+
+    }
+
+    .ma-brand strong {
+
+        font-size: 21px;
+
+        letter-spacing: 4px;
+
+    }
+
+    .ma-brand span {
+
+        font-size: 6px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .ma-back-button {
+
+        font-size: 9px;
+
+        padding: 10px 8px;
+
+    }
+
+    .ma-menu-toggle {
+
+        width: 34px;
+        height: 34px;
+
+    }
+
+    .ma-hero {
+
+        padding: 45px 5%;
+
+    }
+
+    .ma-hero-content h1 {
+
+        font-size: 53px;
+
+        letter-spacing: -2px;
+
+    }
+
+    .ma-hero-content > p {
+
+        font-size: 14px;
+
+    }
+
+    .ma-label {
+
+        font-size: 9px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .ma-primary-btn,
+    .ma-secondary-btn {
+
+        font-size: 11px;
+
+        padding: 12px 15px;
+
+    }
+
+    .ma-transform-universe {
+
+        height: 610px;
+
+        border-radius: 16px;
+
+    }
+
+    .ma-hud {
+
+        top: 18px;
+        left: 12px;
+        right: 12px;
+
+        font-size: 7px;
+
+        letter-spacing: 0.7px;
+
+    }
+
+    .ma-transform-scene {
+
+        top: 40px;
+
+        height: 360px;
+
+    }
+
+    .ma-phone-position {
+
+        width: 145px;
+        height: 290px;
+
+    }
+
+    .ma-main-phone {
+
+        border-radius: 26px;
+
+        padding: 5px;
+
+    }
+
+    .ma-phone-screen {
+
+        border-radius: 18px;
+
+        padding: 12px 8px;
+
+    }
+
+    .ma-phone-status {
+
+        margin-bottom: 20px;
+
+    }
+
+    .ma-phone-screen h2 {
+
+        font-size: 23px;
+
+        margin: 9px 0;
+
+    }
+
+    .ma-phone-app-grid {
+
+        gap: 5px;
+
+        margin-top: 15px;
+
+    }
+
+    .ma-phone-app-grid span {
+
+        width: 29px;
+        height: 29px;
+
+        font-size: 16px;
+
+    }
+
+    .ma-phone-app-grid small {
+
+        font-size: 6px;
+
+    }
+
+    .ma-phone-bottom {
+
+        padding: 6px;
+
+        font-size: 12px;
+
+    }
+
+    .ma-component {
+
+        width: 72px;
+        height: 70px;
+
+        border-radius: 10px;
+
+        gap: 4px;
+
+    }
+
+    .ma-component > span {
+
+        font-size: 22px;
+
+    }
+
+    .ma-component strong {
+
+        font-size: 8px;
+
+        letter-spacing: 0;
+
+    }
+
+    .ma-component small {
+
+        font-size: 5px;
+
+        letter-spacing: 0;
+
+    }
+
+    .ma-component-one {
+
+        --ma-x: -92px;
+        --ma-y: -115px;
+
+    }
+
+    .ma-component-two {
+
+        --ma-x: 92px;
+        --ma-y: -115px;
+
+    }
+
+    .ma-component-three {
+
+        --ma-x: -105px;
+        --ma-y: 0px;
+
+    }
+
+    .ma-component-four {
+
+        --ma-x: 105px;
+        --ma-y: 0px;
+
+    }
+
+    .ma-component-five {
+
+        --ma-x: -92px;
+        --ma-y: 115px;
+
+    }
+
+    .ma-component-six {
+
+        --ma-x: 92px;
+        --ma-y: 115px;
+
+    }
+
+    .ma-transform-controls {
+
+        bottom: 155px;
+
+        gap: 5px;
+
+    }
+
+    .ma-transform-controls button {
+
+        padding: 10px;
+
+        font-size: 10px;
+
+    }
+
+    .ma-transform-info {
+
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+
+        min-height: 130px;
+
+        padding: 15px;
+
+    }
+
+    .ma-transform-info h3 {
+
+        font-size: 15px;
+
+    }
+
+    .ma-transform-info p {
+
+        font-size: 11px;
+
+    }
+
+    .ma-statistics {
+
+        gap: 12px;
+
+        padding: 25px 5%;
+
+    }
+
+    .ma-stat-card {
+
+        padding: 20px 10px;
+
+    }
+
+    .ma-stat-card h2 {
+
+        font-size: 32px;
+
+    }
+
+    .ma-stat-card p {
+
+        font-size: 11px;
+
+    }
+
+    .ma-section {
+
+        padding: 65px 5%;
+
+    }
+
+    .ma-section-description {
+
+        font-size: 13px;
+
+        margin-bottom: 30px;
+
+    }
+
+    .ma-features-grid,
+
+    .ma-solutions-grid,
+
+    .ma-process-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+    }
+
+    .ma-solution-card {
+
+        min-height: auto;
+
+    }
+
+    .ma-pricing-card {
+
+        padding: 30px 22px;
+
+    }
+
+    .ma-gallery-section {
+
+        padding: 65px 4%;
+
+    }
+
+    .ma-gallery-universe {
+
+        height: 465px;
+
+        border-radius: 16px;
+
+    }
+
+    .ma-gallery-perspective {
+
+        perspective: 950px;
+
+    }
+
+    .ma-phone-carousel {
+
+        width: 95px;
+        height: 200px;
+
+        margin-bottom: 45px;
+
+    }
+
+    .ma-gallery-phone {
+
+        border-radius: 17px;
+
+        padding: 4px;
+
+    }
+
+    .ma-gallery-phone-screen {
+
+        padding: 10px 6px;
+
+        border-radius: 12px;
+
+    }
+
+    .ma-gallery-phone-notch {
+
+        width: 25px;
+        height: 5px;
+
+        margin: -5px auto 10px;
+
+    }
+
+    .ma-mock-title {
+
+        font-size: 13px;
+
+        margin: 7px 0;
+
+    }
+
+    .ma-mock-brand {
+
+        font-size: 6px;
+
+    }
+
+    .ma-mock-icon {
+
+        height: 45px;
+
+        font-size: 25px;
+
+    }
+
+    .ma-mock-lines {
+
+        gap: 5px;
+
+        margin: 10px 0;
+
+    }
+
+    .ma-mock-lines span {
+
+        height: 3px;
+
+    }
+
+    .ma-mock-button {
+
+        font-size: 7px;
+
+        padding: 6px;
+
+    }
+
+    .ma-mock-footer {
+
+        margin-top: 9px;
+
+        font-size: 10px;
+
+    }
+
+    .ma-gallery-indicator {
+
+        top: 20px;
+        left: 12px;
+
+        font-size: 7px;
+
+        letter-spacing: 0.7px;
+
+    }
+
+    .ma-gallery-counter {
+
+        top: 20px;
+        right: 12px;
+
+        font-size: 10px;
+
+    }
+
+    .ma-gallery-ring-one {
+
+        width: 200px;
+
+    }
+
+    .ma-gallery-ring-two {
+
+        width: 300px;
+
+    }
+
+    .ma-gallery-ring-three {
+
+        width: 400px;
+
+    }
+
+    .ma-gallery-controls {
+
+        bottom: 55px;
+
+    }
+
+    .ma-gallery-controls button {
+
+        width: 42px;
+        height: 42px;
+
+    }
+
+    .ma-gallery-instruction {
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+
+    }
+
+    .ma-project-description {
+
+        padding: 22px;
+
+    }
+
+    .ma-project-description h3 {
+
+        font-size: 24px;
+
+    }
+
+    .ma-project-statistics {
+
+        gap: 10px;
+
+    }
+
+    .ma-project-stat {
+
+        padding: 15px;
+
+    }
+
+    .ma-project-stat span {
+
+        font-size: 8px;
+
+        letter-spacing: 0.5px;
+
+    }
+
+    .ma-project-stat strong {
+
+        font-size: 14px;
+
+    }
+
+    .ma-technology-grid {
+
+        gap: 12px;
+
+    }
+
+    .ma-technology-card {
+
+        padding: 25px 10px;
+
+    }
+
+    .ma-technology-card h3 {
+
+        font-size: 15px;
+
+    }
+
+    .ma-technology-card p {
+
+        font-size: 11px;
+
+    }
+
+    .ma-faq-item summary {
+
+        font-size: 13px;
+
+        padding: 20px 45px 20px 18px;
+
+    }
+
+    .ma-faq-item p {
+
+        font-size: 12px;
+
+        padding: 0 18px 20px;
+
+    }
+
+    .ma-cta {
+
+        padding: 80px 5%;
+
+    }
+
+    .ma-footer {
+
+        padding: 35px 15px 20px;
+
+    }
+
+    .ma-footer-brand {
+
+        font-size: 45px;
+
+        letter-spacing: 7px;
+
+    }
+
+    .ma-footer-company {
+
+        font-size: 11px;
+
+        letter-spacing: 3px;
+
+    }
+
+    .ma-footer-tagline {
+
+        font-size: 13px;
+
+        letter-spacing: 0.5px;
+
+    }
+
+    .ma-footer-links {
+
+        gap: 15px;
+
+    }
+
+    .ma-footer-links a {
+
+        font-size: 12px;
+
+    }
+
+    .ma-footer-copyright {
+
+        font-size: 10px;
+
+    }
+
+}
+
+
+/* =========================================
+   EXTRA SMALL SCREENS
+========================================= */
+
+@media (max-width: 360px) {
+
+    .ma-component-three {
+
+        --ma-x: -90px;
+
+    }
+
+    .ma-component-four {
+
+        --ma-x: 90px;
+
+    }
+
+    .ma-component-one,
+    .ma-component-five {
+
+        --ma-x: -80px;
+
+    }
+
+    .ma-component-two,
+    .ma-component-six {
+
+        --ma-x: 80px;
+
+    }
+
+    .ma-component {
+
+        width: 65px;
+
+    }
+
+    .ma-brand img {
+
+        width: 35px;
+        height: 35px;
+
+    }
+
+    .ma-hero-content h1 {
+
+        font-size: 45px;
+
+    }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY - REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+    *,
+
+    *::before,
+
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+    .ma-reveal-pending {
+
+        opacity: 1;
+
+        transform: none;
+
+    }
+
+}

@@ -1,0 +1,1220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="ALOE Digital Solution provides SEO optimization,
+          technical SEO, keyword research, local SEO and website
+          performance optimization services.">
+
+    <meta name="theme-color" content="#030c08">
+
+    <title>SEO Optimization | ALOE Digital Solution</title>
+
+    <link rel="stylesheet" href="../css/seo.css">
+
+    <script src="../js/seo.js" defer></script>
+</head>
+
+<body class="seo-page">
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="seo-navbar">
+
+        <a href="../index.html" class="seo-brand">
+
+            <img src="../assets/images/aloe-logo.jpg"
+                 alt="ALOE Digital Solution">
+
+            <div class="seo-brand-text">
+                <strong>ALOE</strong>
+                <span>DIGITAL SOLUTION</span>
+            </div>
+
+        </a>
+
+        <button class="seo-menu-toggle"
+                id="seoMenuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="seoNavLinks">
+            ☰
+        </button>
+
+        <nav class="seo-nav-links" id="seoNavLinks">
+
+            <a href="#overview">Overview</a>
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#completed-projects">Projects</a>
+            <a href="#process">Process</a>
+
+        </nav>
+
+        <a href="../index.html#services"
+           class="seo-back-button">
+            ← Back to Services
+        </a>
+
+    </header>
+
+
+    <!-- =====================================
+         SEARCH ENGINE RADAR HERO
+    ====================================== -->
+
+    <main>
+
+        <section class="seo-hero" id="overview">
+
+            <canvas id="seoHeroCanvas"
+                    aria-hidden="true"></canvas>
+
+            <div class="seo-hero-content">
+
+                <div class="seo-label">
+                    <span class="seo-live-dot"></span>
+                    DIMENSION 07 / SEO OPTIMIZATION
+                </div>
+
+                <h1>
+                    Be Discovered.
+                    <span>Rank Higher.</span>
+                    Grow Further.
+                </h1>
+
+                <p>
+                    Transform your digital presence with intelligent
+                    SEO strategies, optimized website performance
+                    and sustainable organic growth.
+                </p>
+
+                <div class="seo-hero-buttons">
+
+                    <a href="#pricing" class="seo-primary-btn">
+                        Explore SEO Packages ↗
+                    </a>
+
+                    <a href="#completed-projects"
+                       class="seo-secondary-btn">
+                        View Our Projects
+                    </a>
+
+                </div>
+
+                <div class="seo-hero-tags">
+                    <span>Technical SEO</span>
+                    <span>Organic Growth</span>
+                    <span>Search Visibility</span>
+                </div>
+
+            </div>
+
+
+            <!-- RADAR VISUAL -->
+
+            <div class="seo-radar-container"
+                 id="seoRadarContainer">
+
+                <div class="seo-radar-header">
+
+                    <span>ALOE SEARCH SYSTEM / 07</span>
+
+                    <span class="seo-radar-status"
+                          id="seoRadarStatus">
+                        ● SCANNING
+                    </span>
+
+                </div>
+
+                <div class="seo-radar-stage"
+                     id="seoRadarStage">
+
+                    <div class="seo-radar-floor"></div>
+
+                    <div class="seo-radar-orbit orbit-one"></div>
+                    <div class="seo-radar-orbit orbit-two"></div>
+
+                    <div class="seo-radar-scene"
+                         id="seoRadarScene">
+
+                        <canvas id="seoRadarCanvas"
+                                aria-label="Animated search engine radar">
+                        </canvas>
+
+                    </div>
+
+                    <div class="seo-radar-coordinate coordinate-one">
+                        SEARCH / 07
+                    </div>
+
+                    <div class="seo-radar-coordinate coordinate-two">
+                        INDEX / ACTIVE
+                    </div>
+
+                </div>
+
+                <div class="seo-radar-readings">
+
+                    <div>
+                        <span>SCAN ANGLE</span>
+                        <strong id="seoScanAngle">000°</strong>
+                    </div>
+
+                    <div>
+                        <span>DEMO NODES</span>
+                        <strong id="seoNodeCount">00</strong>
+                    </div>
+
+                    <div>
+                        <span>SCAN MODE</span>
+                        <strong>360°</strong>
+                    </div>
+
+                </div>
+
+                <div class="seo-radar-controls">
+
+                    <button id="seoRadarPause" type="button">
+                        Pause
+                    </button>
+
+                    <label for="seoRadarSpeed">
+                        Scan Speed
+                    </label>
+
+                    <input type="range"
+                           id="seoRadarSpeed"
+                           min="0.25"
+                           max="2"
+                           step="0.25"
+                           value="1">
+
+                    <button id="seoRadarReset" type="button">
+                        Reset
+                    </button>
+
+                </div>
+
+                <p class="seo-demo-note">
+                    Visual simulation — not a live search engine crawler.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             COMPANY STATISTICS
+        ====================================== -->
+
+        <section class="seo-statistics"
+                 aria-label="Company statistics">
+
+            <article class="seo-stat-card">
+                <span>01 / PROJECTS</span>
+                <h2 id="seoCompletedCount">—</h2>
+                <p>Completed Projects</p>
+            </article>
+
+            <article class="seo-stat-card">
+                <span>02 / CLIENTS</span>
+                <h2 id="seoClientCount">—</h2>
+                <p>Happy Clients</p>
+            </article>
+
+            <article class="seo-stat-card">
+                <span>03 / ACTIVE</span>
+                <h2 id="seoActiveCount">—</h2>
+                <p>Active Projects</p>
+            </article>
+
+            <article class="seo-stat-card">
+                <span>04 / EXPERIENCE</span>
+                <h2 id="seoExperienceCount">—</h2>
+                <p>Years of Experience</p>
+            </article>
+
+        </section>
+
+
+        <!-- =====================================
+             ALL 18 SEO SERVICES
+        ====================================== -->
+
+        <section class="seo-section" id="services">
+
+            <div class="seo-section-heading">
+
+                <span class="seo-label">
+                    01 / SEARCH OPTIMIZATION
+                </span>
+
+                <h2>Engineered for <span>Visibility.</span></h2>
+
+                <p>
+                    Comprehensive SEO solutions designed to improve
+                    website discoverability, usability and performance.
+                </p>
+
+            </div>
+
+            <div class="seo-services-grid">
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">01</div>
+                    <h3>Complete Website SEO</h3>
+                    <p>
+                        Comprehensive optimization of your website
+                        through technical, content and search strategies.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">02</div>
+                    <h3>On-Page SEO</h3>
+                    <p>
+                        Optimize titles, headings, metadata,
+                        internal links and website content.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">03</div>
+                    <h3>Off-Page SEO</h3>
+                    <p>
+                        Strengthen website reputation through
+                        ethical external promotion and outreach.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">04</div>
+                    <h3>Technical SEO</h3>
+                    <p>
+                        Improve crawlability, website architecture,
+                        structured data and technical performance.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">05</div>
+                    <h3>Local SEO</h3>
+                    <p>
+                        Improve your business visibility for
+                        relevant location-based searches.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">06</div>
+                    <h3>E-Commerce SEO</h3>
+                    <p>
+                        Optimize online stores, product pages
+                        and category structures for search engines.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">07</div>
+                    <h3>Keyword Research</h3>
+                    <p>
+                        Discover relevant search terms aligned
+                        with your business and target audience.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">08</div>
+                    <h3>Competitor Analysis</h3>
+                    <p>
+                        Evaluate competing websites to identify
+                        content gaps and optimization opportunities.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">09</div>
+                    <h3>Google Search Console Setup</h3>
+                    <p>
+                        Configure search performance monitoring,
+                        ownership verification and indexing reports.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">10</div>
+                    <h3>Google Analytics Setup</h3>
+                    <p>
+                        Configure website analytics and agreed
+                        visitor engagement measurements.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">11</div>
+                    <h3>Sitemap Creation & Submission</h3>
+                    <p>
+                        Create XML sitemaps and submit them
+                        to supported search engine platforms.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">12</div>
+                    <h3>Robots.txt Optimization</h3>
+                    <p>
+                        Configure crawler access rules according
+                        to your website structure and requirements.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">13</div>
+                    <h3>Website Indexing Assistance</h3>
+                    <p>
+                        Identify indexing issues and assist
+                        with eligible page indexing requests.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">14</div>
+                    <h3>Website Speed Optimization</h3>
+                    <p>
+                        Improve loading speed, resource delivery
+                        and Core Web Vitals where possible.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">15</div>
+                    <h3>SEO Content Optimization</h3>
+                    <p>
+                        Improve content relevance, readability
+                        and alignment with user search intent.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">16</div>
+                    <h3>Ethical Backlink Development</h3>
+                    <p>
+                        Develop legitimate outreach opportunities
+                        without manipulative link schemes.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">17</div>
+                    <h3>Google Business Profile Optimization</h3>
+                    <p>
+                        Optimize eligible business profiles,
+                        descriptions, categories and information.
+                    </p>
+                </article>
+
+                <article class="seo-service-card">
+                    <div class="seo-service-icon">18</div>
+                    <h3>SEO Audit & Performance Reporting</h3>
+                    <p>
+                        Analyze website issues and provide
+                        actionable recommendations and reports.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PRICING PACKAGES
+        ====================================== -->
+
+        <section class="seo-section seo-pricing-section"
+                 id="pricing">
+
+            <div class="seo-section-heading">
+
+                <span class="seo-label">
+                    02 / OPTIMIZATION PACKAGES
+                </span>
+
+                <h2>Invest in <span>Digital Growth.</span></h2>
+
+                <p>
+                    Flexible SEO packages for businesses,
+                    startups and online stores.
+                </p>
+
+            </div>
+
+            <div class="seo-pricing-grid">
+
+                <!-- STARTER -->
+
+                <article class="seo-pricing-card">
+
+                    <span class="seo-package-tag">
+                        OPTIMIZATION LEVEL / 01
+                    </span>
+
+                    <div class="seo-package-icon">◇</div>
+
+                    <h3>Starter</h3>
+
+                    <p>For new websites and small businesses.</p>
+
+                    <div class="seo-package-price">
+                        <small>Starting from</small>
+                        <h2>₹2,999</h2>
+                        <span>One-time package</span>
+                    </div>
+
+                    <ul class="seo-package-features">
+
+                        <li>Basic website SEO audit</li>
+                        <li>Keyword research</li>
+                        <li>Basic on-page SEO</li>
+                        <li>Title and metadata optimization</li>
+                        <li>XML sitemap creation</li>
+                        <li>Robots.txt configuration</li>
+                        <li>Google Search Console setup</li>
+                        <li>Website indexing assistance</li>
+                        <li>Initial SEO report</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="seo-package-button">
+                        Enquire Now ↗
+                    </a>
+
+                </article>
+
+
+                <!-- PROFESSIONAL -->
+
+                <article class="seo-pricing-card seo-featured">
+
+                    <div class="seo-popular-tag">
+                        PROFESSIONAL PACKAGE
+                    </div>
+
+                    <span class="seo-package-tag">
+                        OPTIMIZATION LEVEL / 02
+                    </span>
+
+                    <div class="seo-package-icon">⬡</div>
+
+                    <h3>Professional</h3>
+
+                    <p>For growing businesses and brands.</p>
+
+                    <div class="seo-package-price">
+                        <small>Starting from</small>
+                        <h2>₹5,999</h2>
+                        <span>Per month</span>
+                    </div>
+
+                    <ul class="seo-package-features">
+
+                        <li>Starter package features</li>
+                        <li>Technical SEO optimization</li>
+                        <li>Advanced keyword research</li>
+                        <li>Competitor analysis</li>
+                        <li>Local SEO optimization</li>
+                        <li>Google Analytics setup</li>
+                        <li>Content optimization</li>
+                        <li>Internal linking improvements</li>
+                        <li>Website speed recommendations</li>
+                        <li>Monthly SEO reporting</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="seo-package-button">
+                        Enquire Now ↗
+                    </a>
+
+                </article>
+
+
+                <!-- PREMIUM -->
+
+                <article class="seo-pricing-card">
+
+                    <span class="seo-package-tag">
+                        OPTIMIZATION LEVEL / 03
+                    </span>
+
+                    <div class="seo-package-icon">✧</div>
+
+                    <h3>Premium</h3>
+
+                    <p>For advanced business SEO requirements.</p>
+
+                    <div class="seo-package-price">
+                        <small>Starting from</small>
+                        <h2>₹11,999</h2>
+                        <span>Per month</span>
+                    </div>
+
+                    <ul class="seo-package-features">
+
+                        <li>Professional package features</li>
+                        <li>Advanced SEO strategy</li>
+                        <li>E-Commerce SEO optimization</li>
+                        <li>Advanced technical SEO</li>
+                        <li>Structured data implementation</li>
+                        <li>Ethical backlink development</li>
+                        <li>Core Web Vitals optimization</li>
+                        <li>Advanced analytics reporting</li>
+                        <li>Continuous performance monitoring</li>
+                        <li>Agreed technical support</li>
+
+                    </ul>
+
+                    <a href="../index.html#contact"
+                       class="seo-package-button">
+                        Enquire Now ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+            <p class="seo-pricing-note">
+                Prices are indicative. Final costs depend on website
+                size, competition and agreed requirements.
+                Search rankings and traffic increases are not guaranteed.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             SEO TRANSFORMATION GALLERY
+        ====================================== -->
+
+        <section class="seo-section seo-project-section"
+                 id="completed-projects">
+
+            <div class="seo-section-heading">
+
+                <span class="seo-label">
+                    03 / ALOE TRANSFORMATION LAB
+                </span>
+
+                <h2>Completed <span>Projects.</span></h2>
+
+                <p>
+                    Explore before-and-after SEO transformations
+                    through our interactive performance gallery.
+                </p>
+
+                <p class="seo-demo-note">
+                    Currently displaying sample concepts and
+                    illustrative metrics, not verified client results.
+                </p>
+
+            </div>
+
+            <div class="seo-gallery"
+                 id="seoGallery"
+                 tabindex="0"
+                 aria-label="SEO project carousel">
+
+                <canvas id="seoGalleryCanvas"
+                        aria-hidden="true"></canvas>
+
+                <div class="seo-gallery-floor"></div>
+
+                <div class="seo-gallery-ring ring-one"></div>
+                <div class="seo-gallery-ring ring-two"></div>
+                <div class="seo-gallery-ring ring-three"></div>
+
+                <div class="seo-gallery-indicator">
+                    <span class="seo-live-dot"></span>
+                    TRANSFORMATION GALLERY
+                </div>
+
+                <div class="seo-gallery-counter"
+                     id="seoGalleryCounter">
+                    01 / 05
+                </div>
+
+                <div class="seo-gallery-stage"
+                     id="seoGalleryStage">
+                    <!-- Project cards generated by JavaScript -->
+                </div>
+
+                <div class="seo-gallery-controls">
+
+                    <button id="seoGalleryPrev"
+                            aria-label="Previous project">
+                        ←
+                    </button>
+
+                    <button id="seoGalleryPlay"
+                            aria-label="Pause automatic carousel">
+                        Ⅱ
+                    </button>
+
+                    <button id="seoGalleryNext"
+                            aria-label="Next project">
+                        →
+                    </button>
+
+                </div>
+
+                <div class="seo-gallery-instruction">
+                    Select a project or use the navigation controls
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT INFORMATION -->
+
+            <div class="seo-project-details">
+
+                <div class="seo-project-description">
+
+                    <span class="seo-label"
+                          id="seoProjectNumber">
+                        PROJECT / 01
+                    </span>
+
+                    <h3 id="seoProjectName">
+                        Business Website SEO
+                    </h3>
+
+                    <p id="seoProjectDescription">
+                        Sample website optimization project.
+                    </p>
+
+                    <div class="seo-project-technologies"
+                         id="seoProjectTechnologies">
+                    </div>
+
+                    <a id="seoProjectVisit"
+                       class="seo-secondary-btn"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       hidden>
+                        Visit Website ↗
+                    </a>
+
+                </div>
+
+                <div class="seo-project-information">
+
+                    <div class="seo-info-card">
+                        <span>CLIENT</span>
+                        <strong id="seoProjectClient">Not added</strong>
+                    </div>
+
+                    <div class="seo-info-card">
+                        <span>PROJECT COST</span>
+                        <strong id="seoProjectPrice">Not added</strong>
+                    </div>
+
+                    <div class="seo-info-card">
+                        <span>COMPLETION TIME</span>
+                        <strong id="seoProjectDuration">Not added</strong>
+                    </div>
+
+                    <div class="seo-info-card">
+                        <span>PROJECT STATUS</span>
+                        <strong id="seoProjectStatus">Sample concept</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- INTERACTIVE COMPARISON DASHBOARD -->
+
+            <div class="seo-comparison-dashboard">
+
+                <div class="seo-dashboard-heading">
+
+                    <div>
+                        <span class="seo-label">
+                            PERFORMANCE ANALYSIS
+                        </span>
+                        <h3>Before vs After</h3>
+                    </div>
+
+                    <span class="seo-demo-badge">
+                        DEMO DATA
+                    </span>
+
+                </div>
+
+                <div class="seo-comparison-controls">
+
+                    <button id="seoBeforeButton"
+                            class="seo-comparison-button"
+                            aria-pressed="false">
+                        Before Optimization
+                    </button>
+
+                    <button id="seoAfterButton"
+                            class="seo-comparison-button active"
+                            aria-pressed="true">
+                        After Optimization
+                    </button>
+
+                </div>
+
+                <div class="seo-dashboard-grid">
+
+                    <div class="seo-score-panel">
+
+                        <h4>Illustrative SEO Score</h4>
+
+                        <div class="seo-score-circle"
+                             id="seoScoreCircle">
+
+                            <div class="seo-score-inner">
+
+                                <strong id="seoScoreValue">78</strong>
+
+                                <span>OUT OF 100</span>
+
+                            </div>
+
+                        </div>
+
+                        <p id="seoScoreDescription">
+                            After optimization
+                        </p>
+
+                    </div>
+
+                    <div class="seo-metrics-panel">
+
+                        <div class="seo-metric">
+
+                            <div class="seo-metric-label">
+                                <span>Performance</span>
+                                <strong id="seoPerformanceValue">0</strong>
+                            </div>
+
+                            <div class="seo-progress-track">
+                                <div class="seo-progress-fill"
+                                     id="seoPerformanceBar"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="seo-metric">
+
+                            <div class="seo-metric-label">
+                                <span>Technical Health</span>
+                                <strong id="seoTechnicalValue">0</strong>
+                            </div>
+
+                            <div class="seo-progress-track">
+                                <div class="seo-progress-fill"
+                                     id="seoTechnicalBar"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="seo-metric">
+
+                            <div class="seo-metric-label">
+                                <span>Content Optimization</span>
+                                <strong id="seoContentValue">0</strong>
+                            </div>
+
+                            <div class="seo-progress-track">
+                                <div class="seo-progress-fill"
+                                     id="seoContentBar"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="seo-metric">
+
+                            <div class="seo-metric-label">
+                                <span>Mobile Usability</span>
+                                <strong id="seoMobileValue">0</strong>
+                            </div>
+
+                            <div class="seo-progress-track">
+                                <div class="seo-progress-fill"
+                                     id="seoMobileBar"></div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="seo-chart-panel">
+
+                        <h4>Illustrative Traffic Trend</h4>
+
+                        <canvas id="seoTrafficChart"
+                                aria-label="Sample organic traffic trend">
+                        </canvas>
+
+                        <p>
+                            Example traffic data, not actual analytics.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SEO TOOLS AND TECHNOLOGIES
+        ====================================== -->
+
+        <section class="seo-section" id="technologies">
+
+            <div class="seo-section-heading">
+
+                <span class="seo-label">
+                    04 / INTELLIGENT TOOLKIT
+                </span>
+
+                <h2>Powered by <span>Technology.</span></h2>
+
+                <p>
+                    Tools and technologies available for
+                    website optimization and performance analysis.
+                </p>
+
+            </div>
+
+            <div class="seo-technology-grid">
+
+                <article class="seo-technology-card">
+                    <div class="seo-tech-icon">GSC</div>
+                    <h3>Google Search Console</h3>
+                    <p>Search performance and indexing.</p>
+                </article>
+
+                <article class="seo-technology-card">
+                    <div class="seo-tech-icon">GA4</div>
+                    <h3>Google Analytics</h3>
+                    <p>Website traffic and engagement.</p>
+                </article>
+
+                <article class="seo-technology-card">
+                    <div class="seo-tech-icon">PSI</div>
+                    <h3>PageSpeed Insights</h3>
+                    <p>Website speed and performance.</p>
+                </article>
+
+                <article class="seo-technology-card">
+                    <div class="seo-tech-icon">LH</div>
+                    <h3>Lighthouse</h3>
+                    <p>Technical website audits.</p>
+                </article>
+
+                <article class="seo-technology-card">
+                    <div class="seo-tech-icon">GT</div>
+                    <h3>Google Trends</h3>
+                    <p>Search interest and research.</p>
+                </article>
+
+                <article class="seo-technology-card">
+                    <div class="seo-tech-icon">GBP</div>
+                    <h3>Google Business Profile</h3>
+                    <p>Local business visibility.</p>
+                </article>
+
+                <article class="seo-technology-card">
+                    <div class="seo-tech-icon">XML</div>
+                    <h3>XML Sitemaps</h3>
+                    <p>Search engine page discovery.</p>
+                </article>
+
+                <article class="seo-technology-card">
+                    <div class="seo-tech-icon">SD</div>
+                    <h3>Structured Data</h3>
+                    <p>Machine-readable website information.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SEO DEVELOPMENT PROCESS
+        ====================================== -->
+
+        <section class="seo-section" id="process">
+
+            <div class="seo-section-heading">
+
+                <span class="seo-label">
+                    05 / OPTIMIZATION WORKFLOW
+                </span>
+
+                <h2>Our SEO <span>Process.</span></h2>
+
+            </div>
+
+            <div class="seo-process-grid">
+
+                <article class="seo-process-card">
+                    <span class="seo-process-number">01</span>
+                    <div class="seo-process-icon">⌕</div>
+                    <h3>Website Audit</h3>
+                    <p>
+                        Analyze website structure, performance
+                        and existing optimization issues.
+                    </p>
+                </article>
+
+                <article class="seo-process-card">
+                    <span class="seo-process-number">02</span>
+                    <div class="seo-process-icon">◎</div>
+                    <h3>Keyword Research</h3>
+                    <p>
+                        Identify relevant keywords and
+                        understand audience search intent.
+                    </p>
+                </article>
+
+                <article class="seo-process-card">
+                    <span class="seo-process-number">03</span>
+                    <div class="seo-process-icon">◇</div>
+                    <h3>SEO Strategy</h3>
+                    <p>
+                        Develop an optimization roadmap
+                        based on business objectives.
+                    </p>
+                </article>
+
+                <article class="seo-process-card">
+                    <span class="seo-process-number">04</span>
+                    <div class="seo-process-icon">⚙</div>
+                    <h3>Implementation</h3>
+                    <p>
+                        Implement agreed technical and
+                        content optimization improvements.
+                    </p>
+                </article>
+
+                <article class="seo-process-card">
+                    <span class="seo-process-number">05</span>
+                    <div class="seo-process-icon">↗</div>
+                    <h3>Performance Monitoring</h3>
+                    <p>
+                        Monitor indexing, search visibility
+                        and website performance indicators.
+                    </p>
+                </article>
+
+                <article class="seo-process-card">
+                    <span class="seo-process-number">06</span>
+                    <div class="seo-process-icon">▤</div>
+                    <h3>Reporting & Improvement</h3>
+                    <p>
+                        Review performance and identify
+                        further optimization opportunities.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FREQUENTLY ASKED QUESTIONS
+        ====================================== -->
+
+        <section class="seo-section" id="faq">
+
+            <div class="seo-section-heading">
+
+                <span class="seo-label">
+                    06 / KNOWLEDGE CENTRE
+                </span>
+
+                <h2>Frequently Asked <span>Questions.</span></h2>
+
+            </div>
+
+            <div class="seo-faq-container">
+
+                <details class="seo-faq-item">
+                    <summary>What is SEO optimization?</summary>
+                    <p>
+                        SEO is the process of improving a website
+                        to help search engines understand its content
+                        and improve its visibility in organic search results.
+                    </p>
+                </details>
+
+                <details class="seo-faq-item">
+                    <summary>How long does SEO take?</summary>
+                    <p>
+                        SEO improvements can take weeks or months
+                        depending on competition, website condition
+                        and search engine processing.
+                    </p>
+                </details>
+
+                <details class="seo-faq-item">
+                    <summary>Can you guarantee first position on Google?</summary>
+                    <p>
+                        No. Search rankings depend on many factors.
+                        We focus on sustainable optimization practices
+                        rather than guaranteed ranking promises.
+                    </p>
+                </details>
+
+                <details class="seo-faq-item">
+                    <summary>Do you provide SEO for existing websites?</summary>
+                    <p>
+                        Yes. Existing websites can be audited and
+                        optimized according to their platform,
+                        access permissions and requirements.
+                    </p>
+                </details>
+
+                <details class="seo-faq-item">
+                    <summary>Do you submit websites to Google?</summary>
+                    <p>
+                        We can assist with Search Console verification,
+                        sitemap submission and indexing requests.
+                        Google independently determines indexing eligibility.
+                    </p>
+                </details>
+
+                <details class="seo-faq-item">
+                    <summary>Do you provide monthly SEO reports?</summary>
+                    <p>
+                        Monthly reporting is included in the proposed
+                        Professional and Premium packages.
+                    </p>
+                </details>
+
+                <details class="seo-faq-item">
+                    <summary>Is SEO a one-time or monthly service?</summary>
+                    <p>
+                        Initial optimization can be a one-time service.
+                        Ongoing monitoring and improvements can be
+                        provided through monthly packages.
+                    </p>
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTACT CTA
+        ====================================== -->
+
+        <section class="seo-cta" id="contact">
+
+            <div class="seo-cta-glow"></div>
+
+            <span class="seo-label">
+                YOUR NEXT DIGITAL ADVANTAGE
+            </span>
+
+            <h2>
+                Get Found.
+                <span>Get Growing.</span>
+            </h2>
+
+            <p>
+                Build a stronger digital presence with
+                ALOE Digital Solution.
+            </p>
+
+            <div class="seo-cta-buttons">
+
+                <a href="../index.html#contact"
+                   class="seo-primary-btn">
+                    ☎ Book a Call
+                </a>
+
+                <a href="../index.html#services"
+                   class="seo-secondary-btn">
+                    Explore All Services
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         CENTERED FOOTER
+    ====================================== -->
+
+    <footer class="seo-footer">
+
+        <img src="../assets/images/aloe-logo.jpg"
+             alt="ALOE logo"
+             class="seo-footer-logo">
+
+        <div class="seo-footer-brand">ALOE</div>
+
+        <p class="seo-footer-company">
+            DIGITAL SOLUTION
+        </p>
+
+        <p class="seo-footer-tagline">
+            Infinite Ideas. Limitless Possibilities.
+        </p>
+
+        <nav class="seo-footer-links">
+
+            <a href="../index.html">Home</a>
+
+            <a href="../index.html#services">Our Services</a>
+
+            <a href="../index.html#projects">Our Projects</a>
+
+            <a href="../index.html#team">Our Team</a>
+
+            <a href="../index.html#contact">Contact Us</a>
+
+        </nav>
+
+        <div class="seo-footer-line"></div>
+
+        <p class="seo-copyright">
+            © <span id="seoCurrentYear">2026</span>
+            ALOE Digital Solution. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
